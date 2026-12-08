@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="中原推廣教育小團隊招生作戰台。免費 SEO、Threads 海巡、紙本 DM、決策紀錄、七天實績與年前目標。">
+<meta name="color-scheme" content="light">
+<title>小團隊招生作戰台｜中原推廣教育</title>
+<style>
+  :root{--paper:#f2f6f4;--white:#fff;--ink:#142e2d;--muted:#46615d;--line:#d7e3dd;--green:#0c6552;--dark:#0b352e;--lime:#dcf68c;--mint:#e4f4e9;--blue:#2c5ba5;--amber:#805111;--cream:#fff2d6;--radius:18px;--shadow:0 8px 24px #143b2a09;--font:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--font);overflow-wrap:anywhere}
+  a{color:var(--green);text-underline-offset:.2em}
+  button,input,select,textarea{font:inherit}
+  button{cursor:pointer}
+  :focus-visible{outline:3px solid #247ab1;outline-offset:3px}
+  [hidden]{display:none!important}
+  .shell{width:min(1184px,calc(100% - 48px));margin-inline:auto}
+  .skip{position:absolute;top:8px;left:8px;transform:translateY(-160%);padding:.5rem 1rem;background:#fff;z-index:10}
+  .skip:focus{transform:none}
+  header.site{position:sticky;top:0;z-index:4;background:#f2f6f4f5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:65px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;white-space:nowrap}
+  .brand-mark{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--dark);color:var(--lime);font-size:15px;font-weight:800}
+  nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  nav a{color:#284843;text-decoration:none;font-size:14px;font-weight:750;padding:7px 9px;border-radius:8px}
+  nav a:hover{background:#e2eee6}
+  main{padding:24px 0 54px}
+  .hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1.24fr .76fr;gap:36px;align-items:center;background:radial-gradient(ellipse at 18% 122%,#176b57 0%,transparent 68%),var(--dark);color:white;border-radius:26px;padding:42px 44px 37px}
+  .hero::after{content:"";position:absolute;z-index:-1;right:-220px;top:-350px;width:700px;aspect-ratio:1;border:1px solid #e2ffb434;border-radius:50%;box-shadow:0 0 0 44px #e2ffb40a,0 0 0 88px #e2ffb408,0 0 0 132px #e2ffb408}
+  .eyebrow{margin:0 0 5px;font-size:14px;font-weight:800;letter-spacing:.045em;color:#c7ecb2}
+  h1,h2,h3,p{margin-top:0}
+  h1{margin-bottom:12px;font-size:clamp(2.45rem,5.2vw,4.35rem);line-height:1.13;letter-spacing:-.035em;font-weight:900}
+  h2{font-size:clamp(1.62rem,3vw,2.38rem);line-height:1.23;letter-spacing:-.035em;margin-bottom:8px;font-weight:850}
+  h3{font-size:1.14rem;line-height:1.38;letter-spacing:-.017em;margin-bottom:7px}
+  p{margin-bottom:12px}
+  .hero p.intro{font-size:1.15rem;color:#e2f2ed;max-width:39ch;margin-bottom:22px}
+  .actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;min-height:44px;align-items:center;justify-content:center;padding:8px 15px;border-radius:10px;border:1px solid transparent;text-decoration:none;font-weight:790;line-height:1.4;text-align:center}
+  .primary{background:var(--lime);color:#193815}
+  .primary:hover{background:#e9ffab}
+  .secondary{background:#fff;color:var(--green);border-color:#a5c5b8}
+  .secondary:hover{background:var(--mint)}
+  .darkbtn{background:var(--green);color:#fff}
+  .darkbtn:hover{background:#084b3d}
+  .hero .secondary{background:#ffffff0d;color:#f4fff9;border-color:#adcfc2ad}
+  .hero .secondary:hover{background:#ffffff1c}
+  .hero-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:25px 0 0;max-width:520px;padding-top:18px;border-top:1px solid #ffffff45}
+  .hero-metrics dt{font-size:14px;color:#dbefe6;font-weight:650}
+  .hero-metrics dd{font-size:clamp(1.35rem,2.5vw,1.85rem);line-height:1.2;letter-spacing:-.03em;color:var(--lime);font-weight:850;margin:0 0 3px;font-variant-numeric:tabular-nums}
+  .hero-check{padding:21px 22px;background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 12px 35px #061c1233}
+  .hero-check h2{font-size:1.25rem}
+  .hero-check small{font-size:13px;color:var(--muted)}
+  .task-check{display:flex;gap:10px;min-height:42px;padding:8px 0;border-top:1px solid var(--line);align-items:flex-start;font-weight:650}
+  input[type=checkbox]{width:19px;height:19px;margin:4px 0 0;flex:0 0 19px;accent-color:var(--green)}
+  .progress{border:0;width:100%;height:9px;display:block;margin:4px 0 12px;accent-color:var(--green)}
+  .panel,.card{border:1px solid var(--line);background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .panel{padding:24px}
+  .card{padding:18px}
+  .region{margin-top:36px}
+  .section-head{display:flex;gap:14px;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+  .section-head p{max-width:62ch;margin:0;color:var(--muted)}
+  .section-head>div>p{margin-bottom:0}
+  .muted{color:var(--muted)}
+  .small{font-size:.87rem;line-height:1.55;color:var(--muted)}
+  .tag{display:inline-flex;align-items:center;width:fit-content;background:var(--mint);color:#19503c;padding:3px 9px;border-radius:999px;font-size:.86rem;font-weight:780}
+  .tag.blue{background:#e9f1fc;color:#254982}
+  .tag.amber{background:var(--cream);color:var(--amber)}
+  .twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .threecol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .fourcol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .role{border-top:4px solid #278168}
+  .role:nth-child(2){border-top-color:var(--blue)}
+  .role:nth-child(3){border-top-color:#ab731d}
+  .role h3{margin-top:8px}
+  .role p,.tool p{margin-bottom:8px}
+  .role ul,.ordered,.short-list{padding-left:1.23rem;margin:9px 0}
+  .role li,.short-list li{margin-bottom:5px}
+  .footline{border-top:1px solid var(--line);padding-top:8px;margin:8px 0 0;font-size:.91rem}
+  .notice{border:1px solid #bed8c9;border-radius:12px;padding:12px 14px;background:var(--mint);color:#1c4e3f;margin:12px 0 0}
+  .notice.warn{background:var(--cream);border-color:#f1d6a0;color:#6d450d}
+  .roadmap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;margin-top:12px;border:1px solid var(--line);border-radius:14px;background:#fff}
+  .phase{padding:14px 16px;border-top:4px solid #269471}
+  .phase:first-child{border-radius:13px 0 0 0}
+  .phase:nth-child(2){border-top-color:#568dcd;border-left:1px solid var(--line)}
+  .phase:nth-child(3){border-top-color:#9e7627;border-left:1px solid var(--line);border-radius:0 13px 0 0}
+  .phase time{font-size:14px;color:var(--muted)}
+  .phase strong{display:block;font-size:1.04rem}
+  .phase p{font-size:.93rem;margin:2px 0 0}
+  .tabs{display:flex;gap:6px;overflow:auto;padding:3px 3px 9px;margin:-3px -3px 6px;scrollbar-width:thin}
+  .tabs button{flex:0 0 auto;min-height:42px;border:1px solid var(--line);background:var(--white);border-radius:9px;padding:7px 11px;color:#254842;font-weight:750;font-size:.91rem}
+  .tabs button[aria-selected=true]{color:white;background:var(--green);border-color:var(--green)}
+  .play{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,.54fr);gap:22px;align-items:start}
+  .play h3{font-size:1.23rem}
+  .play-side{padding:13px 15px;border-radius:12px;background:#f1f7f3}
+  .play-side p:last-child,.play p:last-child{margin-bottom:0}
+  .play-steps{margin:8px 0;padding:0;list-style:none}
+  .play-steps li{padding:7px 0;border-top:1px solid var(--line)}
+  .play-steps b{color:var(--green)}
+  .thread{background:#e7f1ed;border-color:#c3d9ce}
+  .thread-icon{font-size:20px;font-weight:800;width:38px;height:38px;display:inline-grid;place-items:center;background:var(--dark);color:var(--lime);border-radius:11px;margin-bottom:8px}
+  .steps{display:grid;gap:9px;list-style:none;padding:0;margin:0}
+  .steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:11px;align-items:start;padding:10px 11px;background:#fff;border:1px solid #d4e4da;border-radius:12px}
+  .stepnum{display:grid;place-items:center;min-width:34px;height:34px;border-radius:10px;background:var(--mint);color:var(--green);font-weight:850;font-size:.89rem}
+  .steps p{margin:2px 0 0;font-size:.93rem}
+  .keyword-list{display:flex;gap:7px;flex-wrap:wrap}
+  .keyword-list button{min-height:37px;border:1px solid #bfd7cc;border-radius:9px;padding:4px 9px;background:white;color:var(--green);font-weight:720;font-size:.86rem}
+  .keyword-list button:hover{background:#e9f7ed}
+  .snippet{background:#f7faf8;border:1px solid #d5e4dc;border-radius:10px;padding:13px;white-space:pre-wrap;margin:6px 0 8px;color:#193e33;font:inherit;font-size:.94rem}
+  details{border-top:1px solid var(--line);margin-top:12px;padding-top:8px}
+  summary{cursor:pointer;font-weight:750;min-height:32px;color:var(--green)}
+  details p:last-child{margin-bottom:0}
+  .metric{border-radius:13px;padding:12px 13px;background:#f0f6f2;border:1px solid #dce9df}
+  .metric span{display:block;font-size:.86rem;font-weight:730;color:#33554b}
+  .metric strong{display:block;font-size:clamp(1.22rem,2.5vw,1.85rem);font-variant-numeric:tabular-nums;line-height:1.17;margin-top:5px}
+  .metric small{display:block;font-size:.82rem;color:var(--muted);margin-top:5px}
+  .metric.neg strong{color:#9a3328}
+  .chart-row{display:grid;grid-template-columns:minmax(72px,7.6rem) minmax(30px,1fr) minmax(50px,4.6rem);align-items:center;gap:9px;margin:8px 0;font-size:.91rem}
+  .chart-row>span:last-child{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+  .track{height:10px;min-width:20px;background:#e6eeea;border-radius:99px;overflow:hidden}
+  .fill{display:block;height:100%;width:var(--w,0%);border-radius:99px;background:#188369}
+  .fill.blue{background:#477fbd}
+  .fill.gold{background:#a87224}
+  .fill.grey{background:#829791}
+  .agenda{display:grid;gap:6px}
+  .chart-context{margin:0 0 10px;color:var(--muted);font-size:.87rem}
+  .fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 11px;margin:12px 0}
+  label.field{display:flex;min-width:0;flex-direction:column;gap:3px;font-weight:730;font-size:.88rem}
+  label.field input,label.field textarea,label.field select{width:100%;min-width:0;min-height:42px;border:1px solid #a9c2b6;background:white;color:var(--ink);border-radius:8px;padding:6px 9px;font-size:1rem}
+  label.field small{font-weight:500;color:var(--muted);font-size:.8rem}
+  label.field textarea{resize:vertical}
+  input:invalid{border-color:#a13b2e!important}
+  .wide-field{grid-column:1/-1}
+  .summary-text{display:block;width:100%;min-height:155px;border:1px solid var(--line);border-radius:10px;background:#f7faf8;resize:vertical;padding:10px;color:var(--ink);font-size:.91rem}
+  .metric-list{margin:10px 0 0}
+  .metric-list>div{display:flex;gap:8px;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0}
+  .metric-list dd{margin:0;text-align:right;font-weight:860;font-variant-numeric:tabular-nums}
+  .target-meter{margin:12px 0}
+  .target-meter .track{height:14px}
+  .source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .source-grid ul{margin:6px 0;padding-left:18px}
+  .source-grid li{margin:7px 0}
+  .tool h3{font-size:1rem}
+  .tool p{font-size:.93rem}
+  .storage{font-size:.87rem;color:var(--muted);margin-top:8px}
+  button:disabled{opacity:.58;cursor:default}
+  .table-scroll{overflow:auto;margin-top:8px}
+  table{width:100%;border-collapse:collapse;text-align:left}
+  th,td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+  th{background:#f1f7f3;color:#294d42}
+  td{font-size:.92rem}
+  .field-help{color:var(--muted);font-weight:500;font-size:.82rem}
+  .decision-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 14px}
+  .decision-flow p{margin:4px 0 0;font-size:.9rem;color:var(--muted)}
+  .decision-flow .card{padding:12px}
+  .log-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+  .log-toolbar label{min-width:min(230px,100%)}
+  .log-table th:nth-child(2){min-width:205px}
+  .log-table th:nth-child(3){min-width:188px}
+  .log-table td{white-space:pre-line}
+  .log-table td:first-child{font-variant-numeric:tabular-nums}
+  #action-status:not(:empty){position:fixed;bottom:12px;right:12px;z-index:6;max-width:min(340px,calc(100% - 24px));margin:0;padding:10px 15px;background:var(--dark);color:white;border-radius:10px;box-shadow:var(--shadow)}
+  #copy-fallback{min-height:76px}
+  footer{border-top:1px solid var(--line);padding:19px 0 25px;color:var(--muted);font-size:.87rem}
+  footer .shell{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .no-js{padding:8px 14px;background:var(--cream);color:#6d450d;border-radius:10px;margin:0 0 10px}
+  @media(max-width:870px){
+    header.site{position:static}
+    html{scroll-padding-top:16px}
+    .shell{width:calc(100% - 36px)}
+    .hero{gap:20px;padding:29px 26px}
+    .top{gap:6px}.top nav{gap:1px}.top nav a{font-size:.82rem;padding:7px 6px}
+    .threecol,.source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .panel{padding:18px}
+  }
+  @media(max-width:630px){
+    html{scroll-padding-top:12px}
+    header.site{position:static}
+    .shell{width:calc(100% - 24px)}
+    .top{flex-direction:column;align-items:flex-start;justify-content:center;padding:9px 0 7px;gap:4px}
+    .top nav{width:100%;justify-content:flex-start}
+    .top nav a{min-height:38px;padding:6px 7px}
+    .brand-mark{width:29px;height:29px}
+    main{padding-top:13px}
+    .hero,.twocol,.threecol,.source-grid,.play{grid-template-columns:1fr}
+    .hero{padding:22px 16px;border-radius:19px}
+    .hero p.intro{font-size:1rem;margin-bottom:16px}
+    .hero-metrics{margin-top:17px;padding-top:12px;gap:6px}
+    .hero-metrics dt{font-size:.8rem}
+    .hero-check{padding:14px}
+    .fourcol{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .roadmap{grid-template-columns:1fr}
+    .tabs{flex-wrap:wrap;overflow:visible}
+    .decision-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .phase,.phase:nth-child(2),.phase:nth-child(3){border-left:0;border-radius:0;padding:10px 14px}
+    .phase:first-child{border-radius:13px 13px 0 0}
+    .region{margin-top:28px}
+    .section-head{display:block}
+    .section-head>button{margin-top:10px}
+    .panel,.card{padding:15px}
+    .chart-row{grid-template-columns:minmax(60px,6.5rem) minmax(20px,1fr) minmax(45px,4.5rem);font-size:.88rem}
+    .metric{padding:10px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media print{
+    body{background:#fff;font-size:10.5pt}
+    .shell{width:100%}
+    header.site{position:static;background:white;backdrop-filter:none}
+    main{padding:10px 0}
+    .hero{background:white;color:var(--ink);border:1px solid #a9c2b6;padding:12px;gap:10px}
+    .hero p.intro,.hero dt,.hero dd,.eyebrow{color:var(--ink)}
+    .hero::after,header nav,.actions,.tabs,button,.skip,#action-status{display:none!important}
+    .hero-check,.panel,.card{box-shadow:none}
+    .panel,.card,.phase{break-inside:avoid}
+    .region{margin-top:18px}
+    .codecopy{white-space:pre-wrap}
+    .fill,.phase,.tag{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .print-report main>section:not(#results),.print-report #actual-form,.print-report #results details,.print-report .storage{display:none!important}
+    .print-report #results .twocol{grid-template-columns:1fr}
+    .print-report #results .twocol>div:first-child{display:none!important}
+    .print-report #boss-report{display:none!important}
+    .print-report .print-summary{display:block!important;margin:0;white-space:pre-wrap;font:inherit}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site">
+  <div class="shell top">
+    <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true">中</span>中原推廣教育</a>
+    <nav aria-label="頁面導覽">
+      <a href="#team">分工</a>
+      <a href="#courses">課程打法</a>
+      <a href="#threads">Threads 海巡</a>
+      <a href="#results">七天報表</a>
+      <a href="#money">目標和預算</a>
+      <a href="#seo">免費 SEO</a>
+      <a href="#dm">紙本 DM</a>
+      <a href="#decisions">決策紀錄</a>
+      <a href="#tools">工具</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="shell">
+  <noscript><p class="no-js">可閱讀手冊。若要勾選、試算或複製回報，請用一般瀏覽器開啟此 HTML 並允許 JavaScript。</p></noscript>
+  <section class="hero" aria-labelledby="page-title">
+    <div>
+      <p class="eyebrow">小團隊招生　2026/12/09 起</p>
+      <h1 id="page-title">小團隊招生作戰台</h1>
+      <p class="intro">先跑七天，用 Threads 找求課的人、用舊生回流補位、用電話找企業派訓。讓老闆看得見付款、退費和投入工時。</p>
+      <div class="actions">
+        <a class="btn primary" href="#threads">工讀生從這裡開始</a>
+        <a class="btn secondary" href="#results">填老闆回報</a>
+      </div>
+      <dl class="hero-metrics">
+        <div><dd>NT$0</dd><dt>首週建議廣告費</dt></div>
+        <div><dd>2–3 班</dd><dt>首輪確認可售</dt></div>
+        <div><dd>7 天</dd><dt>第一次對帳複盤</dt></div>
+      </dl>
+    </div>
+    <aside class="hero-check" aria-labelledby="check-title">
+      <h2 id="check-title">今天 30 分鐘內交付</h2>
+      <p class="small" id="check-msg" aria-live="polite">0 / 4 項完成</p>
+      <progress class="progress" id="check-progress" max="4" value="0" aria-label="今天工作完成數">0</progress>
+      <label class="task-check"><input type="checkbox" data-check="choose">主管選 2–3 班，課務核對可售名額與截止日。</label>
+      <label class="task-check"><input type="checkbox" data-check="try">櫃台用手機走一次報名與付款流程。</label>
+      <label class="task-check"><input type="checkbox" data-check="scan">工讀生找 5 則公開求課貼文，交最相關的 2 則。</label>
+      <label class="task-check"><input type="checkbox" data-check="owner">指定一位彙整人，決定第 7 天給老闆看哪些數字。</label>
+    </aside>
+  </section>
+
+  <section id="team" class="region" aria-labelledby="team-title">
+    <div class="section-head"><div><h2 id="team-title">人少就分這三個角色</h2><p>同一個人可兼任。每一班、每一則對外回覆和每一筆企業名單都指定一位主責。</p></div></div>
+    <div class="threecol">
+      <article class="card role">
+        <span class="tag">工讀生　每日 30 分鐘</span>
+        <h3>找需求、寫草稿、留紀錄</h3>
+        <ul><li>先跑一輪 Threads 海巡。</li><li>用課務確認的班表對年級、時段和費用。</li><li>把 2 則回覆草稿和來源貼到工作群。</li></ul>
+        <p class="footline"><strong>交付</strong>　公開貼文連結、問題摘要、能幫什麼、待審草稿。</p>
+      </article>
+      <article class="card role">
+        <span class="tag blue">行銷／櫃台　每日 30–45 分鐘</span>
+        <h3>審回覆、接詢問、追未付</h3>
+        <ul><li>用校方授權帳號發文或回覆。</li><li>用既有官方 LINE、電話或 EDM 服務適合對象。</li><li>查接到的詢問、建單與付款，記一次來源。</li></ul>
+        <p class="footline"><strong>交付</strong>　今日卡住的付款、對應課程、下一個動作。</p>
+      </article>
+      <article class="card role">
+        <span class="tag amber">主管／課務／財務　每日 15 分鐘彙整</span>
+        <h3>確認有位、對款、核准花費</h3>
+        <ul><li>課務確認可售、截止、優惠、師資和資格。</li><li>財務查實際收款與退款。主管裁決要推哪班。</li><li>企業若有需求，指派一人完成課務與請款交接。</li></ul>
+        <p class="footline"><strong>交付</strong>　可售名額、淨收款、本週唯一優先事項。</p>
+      </article>
+    </div>
+    <div class="roadmap" aria-label="首週工作時程圖">
+      <div class="phase"><time>第 1 天</time><strong>確定班表、走一次付款</strong><p>挑一門營隊、一門職能。第三班只有在有人可跟單時再開。</p></div>
+      <div class="phase"><time>第 2–3 天</time><strong>測 Threads、舊生和企業窗口</strong><p>工讀生每天一輪，行銷審回覆，企業線先確認派訓人。</p></div>
+      <div class="phase"><time>第 4–7 天</time><strong>追未付、對帳、留有效的做法</strong><p>找最大流失步驟，只改一項。第七天給老闆看實績。</p></div>
+    </div>
+    <p class="notice">如果當天只有一名正職和一名工讀生，由工讀生找資料寫草稿，正職處理對外回覆和跟單。課務與財務各給一份核對數字即可。</p>
+  </section>
+
+  <section id="courses" class="region" aria-labelledby="courses-title">
+    <div class="section-head"><div><h2 id="courses-title">不同的課，從哪裡推</h2><p>選一個課型，直接照著做。例子來自 12/09 的官網盤點，實際日期、資格與餘額由課務每天確認。</p></div></div>
+    <div class="panel">
+      <div class="tabs" role="tablist" aria-label="切換課型">
+        <button id="tab-camp" role="tab" aria-selected="true" aria-controls="play-camp" type="button">冬令營／兒童</button>
+        <button id="tab-work" role="tab" aria-selected="false" aria-controls="play-work" tabindex="-1" type="button">Excel／職能</button>
+        <button id="tab-renew" role="tab" aria-selected="false" aria-controls="play-renew" tabindex="-1" type="button">語言／續班</button>
+        <button id="tab-hobby" role="tab" aria-selected="false" aria-controls="play-hobby" tabindex="-1" type="button">藝文／體驗</button>
+        <button id="tab-b2b" role="tab" aria-selected="false" aria-controls="play-b2b" tabindex="-1" type="button">工地主任／品管</button>
+        <button id="tab-cert" role="tab" aria-selected="false" aria-controls="play-cert" tabindex="-1" type="button">證照／補助／學分</button>
+      </div>
+      <article class="play" id="play-camp" role="tabpanel" aria-labelledby="tab-camp">
+        <div><h3>讓家長兩眼就找到合適的梯次</h3><ul class="play-steps">
+          <li><b>準備</b>　拍一件真正的作品，做一張年級、日期、全日或半日、接送、總費用的圖。</li>
+          <li><b>推法</b>　Threads 回應家長的實際問題。同主題可用在既有 FB、IG 和可聯繫的家長 EDM。</li>
+          <li><b>下一步</b>　確認年級與日期後，給一個可售梯次的官方報名頁。</li></ul>
+        </div>
+        <aside class="play-side"><p><strong>先追</strong>　問過日期的家長有幾位付款。</p><p><strong>課程例</strong>　AI 繪圖營 115580046，1/21–22，小三到國三，David Chang 老師。盤點原價 NT$4,000，早鳥 85 折的適用條件與 1/5 截止請看班頁。</p><a href="https://oce.cycu.edu.tw/course/detail/115580046/" target="_blank" rel="noopener">核對官方梯次與優惠</a></aside>
+      </article>
+      <article class="play" id="play-work" role="tabpanel" aria-labelledby="tab-work" hidden>
+        <div><h3>用一張報表讓上班族看懂會學什麼</h3><ul class="play-steps">
+          <li><b>準備</b>　用虛構資料示範原表與完成報表。列初學或進階、需自備的工具、晚上或假日時段。</li>
+          <li><b>推法</b>　先推給有行銷依據的職能舊生。Threads 回應有人主動找的在地班。</li>
+          <li><b>下一步</b>　給一個適合程度的實際梯次。有人想報多位才轉企業窗口。</li></ul>
+        </div>
+        <aside class="play-side"><p><strong>先追</strong>　實付席次及多少人卡在時段。</p><p><strong>課程例</strong>　1/8 Excel 初階 NT$3,000、12/29 Power BI 入門 NT$6,000，官網均列楊玉文老師。</p><a href="https://oce.cycu.edu.tw/course/list/C0004/" target="_blank" rel="noopener">核對資訊電腦課程</a></aside>
+      </article>
+      <article class="play" id="play-renew" role="tabpanel" aria-labelledby="tab-renew" hidden>
+        <div><h3>舊生續班，先做程度和時間配對</h3><ul class="play-steps">
+          <li><b>準備</b>　列上一班與下一梯的級數、日期及上課方式，請老師拍 15 秒示範。</li>
+          <li><b>推法</b>　用既有分眾 LINE 或 EDM 提醒。Threads 回覆零基礎提問時先說怎麼挑程度。</li>
+          <li><b>下一步</b>　回覆兩個能選的時段，給正式報名連結。</li></ul>
+        </div>
+        <aside class="play-side"><p><strong>先追</strong>　同級舊生續報人數與空位。</p><p><strong>課程例</strong>　12/23 日語 L0，陳岐理老師，公告 NT$3,200。先確認學員程度與上課方式。</p><a href="https://oce.cycu.edu.tw/course/detail/115511056/" target="_blank" rel="noopener">核對日語課程</a></aside>
+      </article>
+      <article class="play" id="play-hobby" role="tabpanel" aria-labelledby="tab-hobby" hidden>
+        <div><h3>一張作品圖、一個附近時段</h3><ul class="play-steps">
+          <li><b>準備</b>　拍成品或一堂課的成果，標清楚地點、材料和費用。</li>
+          <li><b>推法</b>　老師社群、櫃台、校內或同意協助的合作點。每個點用可辨識的不同 QR。</li>
+          <li><b>下一步</b>　對有意且可依法聯繫的學員提供下一階課程。</li></ul>
+        </div>
+        <aside class="play-side"><p><strong>先追</strong>　每個點帶來幾張有效訂單。</p><p><strong>課程例</strong>　1/30 春聯書法兒童手作，果果老師，盤點牌價 NT$800。宜先用現有管道試。</p><a href="https://oce.cycu.edu.tw/course/detail/115511474/" target="_blank" rel="noopener">核對手作課程</a></aside>
+      </article>
+      <article class="play" id="play-b2b" role="tabpanel" aria-labelledby="tab-b2b" hidden>
+        <div><h3>工地主任和品管，先問企業派訓</h3><ul class="play-steps">
+          <li><b>找公司</b>　查桃園近 90 天工程決標，選 10 家有地方工程紀錄且能找到企業總機的公司。</li>
+          <li><b>找窗口</b>　打公司總機，問工務或人資訓練。確認初訓／回訓、人數、完成期限及付款窗口。</li>
+          <li><b>配梯次</b>　企業同意收件後，由課務核對資格和梯次，寄正式簡章。沒可配梯次就記錄需求月份。</li></ul>
+        </div>
+        <aside class="play-side"><p><strong>首週建議</strong>　10 家首次聯絡、2 家有效需求。企業只有實際入帳才進收款。</p><p><a href="https://gpis.tycg.gov.tw/PwbTycg_Info/Home/ContractOperationInfo" target="_blank" rel="noopener">桃園決標查詢</a>　<a href="https://www.pcc.gov.tw/content/index?eid=271&amp;lang=1&amp;type=C" target="_blank" rel="noopener">品管班官方資訊</a></p><button class="btn secondary" type="button" data-copy="corp-script">複製電話開場</button></aside>
+      </article>
+      <article class="play" id="play-cert" role="tabpanel" aria-labelledby="tab-cert" hidden>
+        <div><h3>先把資格、截止與費用寫成一張清單</h3><ul class="play-steps">
+          <li><b>準備</b>　標明報名資格、上課日期、考試或申請時間，以及補助或認列由誰審核。</li>
+          <li><b>推法</b>　校方 FAQ、既有學員的分眾訊息、老師說明與可合作的校內單位。</li>
+          <li><b>下一步</b>　疑似適合者交課務確認，用正式頁面報名及繳費。</li></ul>
+        </div>
+        <aside class="play-side"><p><strong>先追</strong>　符合資格的詢問、繳費與完成報名。</p><p><a href="https://oce.cycu.edu.tw/course/detail/1155J0002/" target="_blank" rel="noopener">核對隨班附讀</a>　<a href="https://ojt.wda.gov.tw/" target="_blank" rel="noopener">在職訓練網</a></p></aside>
+      </article>
+      <textarea id="corp-script" hidden>您好，我是中原大學推廣教育處的＿＿。想請問貴公司工地主任或公共工程品管的派訓，通常由工務、人資還是行政同仁負責？我們想先確認近期是否有人需要初訓或回訓，有需要再提供正式梯次和資格說明。</textarea>
+    </div>
+    <details class="panel">
+      <summary>企業開發怎麼記，才不會兩人打同一家</summary>
+      <p class="small">工讀生把公司名、決標連結、公開總機貼到工作群。主管分派後由一人打，第一次未接可換時段再試一次。對方有需求，承辦人約定下次聯絡日。對方拒絕就標註停止聯絡。</p>
+      <p class="snippet" id="corp-handoff">公司｜公開決標連結｜公司總機｜負責同事
+已確認窗口部門｜工地主任／品管｜初訓／回訓｜人數｜最晚完成日
+已同意收簡章／等回覆／暫無需求｜下次聯絡日｜是否已入帳</p>
+      <button class="btn secondary" type="button" data-copy="corp-handoff">複製企業紀錄格式</button>
+    </details>
+  </section>
+
+  <section id="threads" class="region" aria-labelledby="threads-title">
+    <div class="section-head"><div><h2 id="threads-title">Threads 海巡 30 分鐘</h2><p>找已經在問課的人。先回答他現在需要知道的事，有合適的班再給一個官方入口。</p></div><span class="tag">人工搜尋與回覆</span></div>
+    <div class="panel thread twocol">
+      <div>
+        <ol class="steps">
+          <li><span class="stepnum">5 分</span><div><strong>先看今天能推薦什麼</strong><p>課務給班名、可售狀態、日期、費用和報名頁。</p></div></li>
+          <li><span class="stepnum">10 分</span><div><strong>用地區＋需求搜尋</strong><p>找近七天、公開、確實在問的人。先記 5 則，成人與兒童的需求各自分開。</p></div></li>
+          <li><span class="stepnum">10 分</span><div><strong>選 2 則寫短草稿</strong><p>回答原問題，說明校方身分。有對應梯次才附一個正式連結。無法確認就先交課務。</p></div></li>
+          <li><span class="stepnum">5 分</span><div><strong>貼到工作群等審核</strong><p>由獲授權同仁發布。回覆後記錄來源，有新詢問交櫃台。</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3>可複製的搜尋詞</h3>
+        <div class="keyword-list" aria-label="複製海巡搜尋詞">
+          <button type="button" data-text="桃園 冬令營">桃園 冬令營</button>
+          <button type="button" data-text="中壢 寒假 營隊">中壢 寒假 營隊</button>
+          <button type="button" data-text="中壢 Excel 課程">中壢 Excel 課程</button>
+          <button type="button" data-text="桃園 日文 零基礎">桃園 日文 零基礎</button>
+          <button type="button" data-text="桃園 親子 半日">桃園 親子 半日</button>
+        </div>
+        <p class="small"><a href="https://www.threads.com/" target="_blank" rel="noopener">打開 Threads 手動搜尋</a></p>
+        <h3>一則家長回覆草稿</h3>
+        <p id="reply-sample" class="snippet">如果要排接送，可以先比適合年級、全日或半日，以及午餐怎麼安排。我是中原大學推廣教育處的同仁。如果你在找中壢的梯次，可以用我們的官方營隊頁先看日期和對象。</p>
+        <div class="actions"><button class="btn secondary" type="button" data-copy="reply-sample">複製草稿</button><a class="btn secondary" href="https://oce.cycu.edu.tw/course/list/C1001/" target="_blank" rel="noopener">官方營隊頁</a></div>
+        <details>
+          <summary>複製工讀生交班格式</summary>
+          <p id="handoff-sample" class="snippet">日期｜課型／課程代碼｜公開貼文連結
+對方在問什麼｜
+我能幫什麼／待確認事項｜
+回覆草稿｜
+審核人／下一步與期限｜</p>
+          <button class="btn secondary" type="button" data-copy="handoff-sample">複製交班格式</button>
+        </details>
+      </div>
+    </div>
+    <div class="twocol" style="margin-top:12px">
+      <p class="notice" style="margin:0"><strong>每天再做一則校方原創貼文。</strong> 用一張作品圖或 15 秒老師示範，寫清楚適合誰、日期和下一步。同一主題可改寫成既有 FB、IG 和 EDM 版本。</p>
+      <p class="notice warn" style="margin:0"><strong>略過無關串與拒絕行銷的對象。</strong> 遇到未成年資訊、資格、退款或抱怨，交主管或課務。避免重複貼同文、批量私訊，交班只留公開連結和需求摘要。 <a href="https://help.instagram.com/769983657850450" target="_blank" rel="noopener">Threads 使用規範</a></p>
+    </div>
+    <p class="notice">前 3 天也能看到訊號。每天交班寫「找到幾則、校方實際回了幾則、帶來幾個有效詢問」。貼文本身可記瀏覽和回覆。到第 7 天再用校方對帳確認由 Threads 帶來的付費席。</p>
+  </section>
+
+  <section id="results" class="region" aria-labelledby="results-title">
+    <div class="section-head"><div><h2 id="results-title">七天回報，老闆先看這四格</h2><p>由同一位彙整人依校方付款帳填寫。0 表示確認沒有，空白表示還未核對。</p></div><button class="btn secondary" id="demo-toggle" type="button" aria-pressed="false">看示範數字</button></div>
+    <div id="demo-alert" class="notice warn" hidden>目前顯示示範。這是用來教團隊怎麼看圖的數字，未計入中原實績，回報按鈕暫停。</div>
+    <div class="panel" style="margin-top:12px">
+      <div class="fourcol" aria-live="polite" aria-label="老闆四項數字">
+        <div class="metric"><span>已付款扣退款</span><strong id="stat-net">待填</strong><small>收款與退款以同週實際入帳為準</small></div>
+        <div class="metric"><span>有效付費席</span><strong id="stat-seats">待填</strong><small>已付款席次減全額退掉的席次</small></div>
+        <div class="metric"><span>新增加花的錢</span><strong id="stat-spend">待填</strong><small>廣告、印刷與其他現金支出</small></div>
+        <div class="metric"><span>團隊投入時間</span><strong id="stat-hours">待填</strong><small>記工讀、回覆、製作及對帳工時</small></div>
+      </div>
+      <div class="twocol" style="margin-top:16px">
+        <div>
+          <h3>把實績填進來</h3>
+          <div class="fields" id="actual-form">
+            <label class="field">起日<input data-field="start" type="date" value="2026-12-09"></label>
+            <label class="field">截止日<input data-field="end" type="date" value="2026-12-15"></label>
+            <label class="field">有效詢問（人）<input data-field="leads" type="number" min="0" max="99999" step="1" placeholder="待核對"></label>
+            <label class="field">有效付費席<input data-field="seats" type="number" min="0" max="99999" step="1" placeholder="待核對"></label>
+            <label class="field">已收款（NT$）<input data-field="receipts" type="number" min="0" max="999999999" step="1" placeholder="待核對"></label>
+            <label class="field">已退款（NT$）<input data-field="refunds" type="number" min="0" max="999999999" step="1" placeholder="待核對"></label>
+            <label class="field">新現金支出（NT$）<input data-field="spend" type="number" min="0" max="999999999" step="1" placeholder="待核對"></label>
+            <label class="field">團隊工時<input data-field="hours" type="number" min="0" max="99999" step=".5" placeholder="待核對"></label>
+            <label class="field">企業有效需求（家）<input data-field="corp" type="number" min="0" max="99999" step="1" placeholder="待核對"></label>
+            <label class="field">Threads 可核對付費席<input data-field="thread" type="number" min="0" max="99999" step="1" placeholder="待核對"></label>
+            <label class="field">企業已入帳（NT$）<input data-field="corpCash" type="number" min="0" max="999999999" step="1" placeholder="已收款的子集"></label>
+            <label class="field wide-field">下一步及證據<input data-field="next" type="text" maxlength="160" placeholder="例：AI 營多問接送，已補時間圖。附內部對帳位置，勿填個資。"></label>
+          </div>
+        </div>
+        <div>
+          <h3>七天目標進度</h3>
+          <p class="chart-context">起步建議 10 位有效詢問、3 席實付、2 家企業需求。從下方調整。</p>
+          <div class="agenda" aria-label="首週實績對照目標圖">
+            <div class="chart-row"><span>有效詢問</span><div class="track"><span class="fill blue" id="bar-leads"></span></div><span id="ratio-leads">— / 10</span></div>
+            <div class="chart-row"><span>有效付費席</span><div class="track"><span class="fill" id="bar-seats"></span></div><span id="ratio-seats">— / 3</span></div>
+            <div class="chart-row"><span>企業有效需求</span><div class="track"><span class="fill gold" id="bar-corp"></span></div><span id="ratio-corp">— / 2</span></div>
+          </div>
+          <details>
+            <summary>調整首週目標</summary>
+            <div class="fields">
+              <label class="field">詢問目標（人）<input data-field="goalLeads" type="number" min="1" max="99999" step="1" value="10"></label>
+              <label class="field">付費目標（席）<input data-field="goalSeats" type="number" min="1" max="99999" step="1" value="3"></label>
+              <label class="field">企業需求目標（家）<input data-field="goalCorp" type="number" min="1" max="99999" step="1" value="2"></label>
+            </div>
+          </details>
+          <p id="report-warning" class="notice warn" role="status" hidden></p>
+          <h3 style="margin-top:15px">可貼給老闆的文字</h3>
+          <p class="small">先填「下一步及證據」，可寫本週最重要的兩個決策代號。要看過程時再打開<a href="#decisions">決策紀錄</a>。</p>
+          <textarea id="boss-report" class="summary-text" rows="7" aria-label="給老闆的回報" readonly></textarea>
+          <pre id="print-summary" class="print-summary" hidden></pre>
+          <div class="actions" style="margin-top:8px"><button class="btn darkbtn" type="button" id="report-copy" data-copy="boss-report">複製回報</button><button class="btn secondary" id="print" type="button">列印／存成 PDF</button></div>
+          <p class="storage" id="storage-tip">這些欄位在支援本機儲存的瀏覽器會保留。團隊由一位彙整人填，複製回報到既有工作群。</p>
+          <details><summary>換週怎麼做</summary><p class="small">先複製回報到工作群保留上週結果。清空後填新日期，再輸入當週實績。</p><button class="btn secondary" id="reset-week" type="button">清空本週實績</button></details>
+        </div>
+      </div>
+    </div>
+    <details class="panel" style="margin-top:12px">
+      <summary>計算口徑與來源怎麼記</summary>
+      <ul class="short-list">
+        <li><strong>有效詢問</strong>　明確問課名、時段、價格或資格，同一人在同週同課只記一次。</li>
+        <li><strong>有效付費席</strong>　以這週已付的課程明細扣該批全額退款席。部分退費只調金額。各通路加總前先去重。</li>
+        <li><strong>Threads 來源</strong>　用專用連結，或由櫃台問「從哪裡看到？」後記入校方後台。平台瀏覽和校方付款分開計，來源不明填未知。</li>
+        <li><strong>企業需求</strong>　已知負責窗口、哪類訓練、人數及期限，才算一家公司。已入帳另記在收款裡。</li>
+        <li><strong>驗證成長</strong>　首週先核對有沒有付款和支出。要說是增量，拿相同春節前週數、工作日和退款口徑比較，或找可行的名單對照組。</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="money" class="region" aria-labelledby="money-title">
+    <div class="section-head"><div><h2 id="money-title">年前目標與花錢決策</h2><p>年前收款截點先設 2027/02/03。把基線、平均實收與真實空位填好，再承諾增長幅度。</p></div></div>
+    <div class="twocol">
+      <div class="panel">
+        <span class="tag">可試算</span><h3 style="margin-top:8px">收入差多少，要補幾席</h3>
+        <p class="small">先算去年同期淨收加上想成長的幅度，再扣今年沿用原本做法預估能收到的錢。用差額除以平均每席淨收，無條件進位。缺內部數字就先留白。</p>
+        <div class="fields">
+          <label class="field">去年同期淨收（NT$）<input data-field="lastYear" type="number" min="0" max="999999999" step="1" placeholder="待財務"></label>
+          <label class="field">今年自然基線（NT$）<input data-field="baseline" type="number" min="0" max="999999999" step="1" placeholder="待財務"></label>
+          <label class="field">希望增加（%）<input data-field="increase" type="number" min="0" max="900" step=".1" placeholder="例 10"></label>
+          <label class="field">每席淨收（NT$）<input data-field="unit" type="number" min="1" max="999999999" step="1" placeholder="扣折扣、預估退款"></label>
+          <label class="field">主推班剩餘可售席<input data-field="capacity" type="number" min="0" max="99999" step="1" placeholder="實際可售"></label>
+        </div>
+        <dl class="metric-list" aria-live="polite">
+          <div><dt>年前淨收目標</dt><dd id="calc-target">待填</dd></div>
+          <div><dt>比自然基線還差</dt><dd id="calc-gap">待填</dd></div>
+          <div><dt>至少多賣</dt><dd id="calc-seats">待填</dd></div>
+        </dl>
+        <div class="target-meter"><div class="track" aria-hidden="true"><span class="fill" id="capacity-bar"></span></div><p class="small" id="capacity-note" aria-live="polite" style="margin-top:6px">填完目標、每席淨收和可售席，可判斷班級夠不夠賣。</p></div>
+        <button type="button" class="btn secondary" id="plan-example" aria-expanded="false" aria-controls="plan-example-text">用獨立例題看算法</button>
+        <p id="plan-example-text" class="notice" hidden>例如去年淨收 NT$100,000，今年自然基線 NT$96,500，想成長 10%，目標 NT$110,000，還差 NT$13,500。每席淨收 NT$4,500，就至少要多賣 3 席。此例不會寫入欄位。</p>
+      </div>
+      <div class="panel">
+        <span class="tag amber">預算很少</span><h3 style="margin-top:8px">先跑免費，有證據再測小額</h3>
+        <ul class="steps">
+          <li><span class="stepnum">先</span><div><strong>連續七天，新增廣告費 NT$0</strong><p>沿用網站、Threads、既有 EDM、官方 LINE 和手機。先把有詢問卻未付的原因處理掉。</p></div></li>
+          <li><span class="stepnum">再</span><div><strong>只有同班已有 3 席可核對的自然付款，才提小額測試</strong><p>也要有空位、手機可付款、剩餘時間夠。主管若有額度，可先核一班 NT$500–1,000 總上限。</p></div></li>
+          <li><span class="stepnum">停</span><div><strong>到上限即停花，留 48 小時對款</strong><p>滿班、錯價、付款卡住立即停。實付少或成本太高先修一件事，再決定是否值得開另一輪。</p></div></li>
+        </ul>
+        <p class="notice">參考算式　每席淨收 NT$3,000，減新增授課與材料 NT$1,200，每席貢獻 NT$1,800。保留一半的話，每多帶來一席可接受的廣告成本約 NT$900。</p>
+        <p class="small" style="margin:10px 0 0">以上是起步建議。要再加碼，至少有 3 個該付費批次的有效付費席、成本低於核定上限、仍有空位及足夠時間。每席廣告成本用該批廣告費除以來源可核對的有效付費席。零席就暫停，先查付款流程和來源。</p>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <h3>第七天看結果，決定時間花在哪</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">看到什麼</th><th scope="col">下一步</th><th scope="col">代價或風險</th></tr></thead>
+          <tbody>
+            <tr><td>有人看、沒人問</td><td>只改一項。改搜尋詞、首圖或標題，三天後回看。</td><td>別為瀏覽量反覆做新圖。先重用現有素材。</td></tr>
+            <tr><td>有人問、沒人付</td><td>櫃台逐一確認卡在時間、資格、費用或付款。先改善最常見的一項。</td><td>先查成交障礙，折扣會吃掉每席收入。</td></tr>
+            <tr><td>有付款、還有位</td><td>沿用有效管道做下一輪。有預算時才提小額廣告。</td><td>先確認實際名額與開班，再增加曝光。</td></tr>
+            <tr><td>企業有需求、未入帳</td><td>訂下一個確認日，追班期、內部批准與請款。</td><td>企業要等批准。年前先看確定能入帳的案子。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small" style="margin:10px 0 0">按三個角色每日安排，合計約 75–90 分鐘。若每個工作日都做，五天約 6 小時 15 分至 7 小時 30 分。額外的企業通話、設計或處理退款，照實列入工時。</p>
+    </div>
+    <div class="roadmap" aria-label="年前後續工作時程">
+      <div class="phase"><time>首輪後至 2027/01/05</time><strong>先推核准的營隊優惠</strong><p>提前確認優惠適用、截止與可售席。保留有效管道。</p></div>
+      <div class="phase"><time>01/06–01/27</time><strong>追續班、職能和企業回覆</strong><p>每週查付款和空位。補班務最有把握的課。</p></div>
+      <div class="phase"><time>01/28–02/03</time><strong>收尾、提醒付款、對帳</strong><p>確認假前實際處理時間。付款未到的記下次追蹤日。</p></div>
+    </div>
+  </section>
+
+    <section id="seo" class="region" aria-labelledby="seo-title">
+    <div class="section-head"><div><h2 id="seo-title">免費 SEO，工讀生先做 20 分鐘</h2><p>SEO 是讓正在用 Google 找課的人看得到我們。先找出對方用的字，再把官網該班的內容寫清楚。</p></div></div>
+    <div class="decision-flow" aria-label="SEO 查詢到回看的流程">
+      <div class="card"><strong>① 找字</strong><p>Google 搜尋、Threads、櫃台實際問題。</p></div>
+      <div class="card"><strong>② 看季節</strong><p>Trends 比相同地區與期間。</p></div>
+      <div class="card"><strong>③ 核對官網</strong><p>Search Console 看該頁的查詢和索引。</p></div>
+      <div class="card"><strong>④ 回看</strong><p>改一項，記改前後的點擊、詢問與收款。</p></div>
+    </div>
+    <div class="twocol">
+      <article class="card">
+        <span class="tag">公開查詢　瀏覽器即可</span>
+        <h3 style="margin-top:8px">Google 搜尋與 Trends</h3>
+        <ol class="ordered">
+          <li>搜 3 個詞。抄下自動完成、相關搜尋（若有）、前三個相關結果的頁名與家長常問的資訊。</li>
+          <li>在 Google Trends 按「探索」，比較 2–3 組搜尋字詞。地區先用台灣，時間選過去 12 個月。看寒暑假前是否升溫。</li>
+          <li>在下方看「相關查詢」。地方詞資料太少時，先比「冬令營」「兒童程式營」，另用 Google 搜尋核對中壢、桃園的實際結果。</li>
+        </ol>
+        <div class="keyword-list" aria-label="複製 SEO 練習搜尋詞">
+          <button type="button" data-text="桃園 冬令營">桃園 冬令營</button><button type="button" data-text="中壢 Excel 初階">中壢 Excel 初階</button><button type="button" data-text="桃園 工地主任 訓練">桃園 工地主任 訓練</button><button type="button" data-text='site:oce.cycu.edu.tw "AI繪圖"'>搜尋中原 AI 繪圖</button>
+        </div>
+        <p class="small" style="margin-top:8px">Trends 的 0–100 是相對熱度，0 也可能是資料不足。搜尋建議可當用字線索。用 <code>site:</code> 快速找頁，正式索引狀態以 Search Console 的網址審查為準。</p>
+        <p class="small"><a href="https://www.google.com/" target="_blank" rel="noopener">Google 搜尋</a>　<a href="https://trends.google.com/trends/explore?geo=TW" target="_blank" rel="noopener">Google Trends 台灣</a>　<a href="https://support.google.com/trends/answer/4365533?hl=zh-Hant" target="_blank" rel="noopener">Google 說明 0–100</a></p>
+      </article>
+      <article class="card">
+        <span class="tag blue">校方帳號　由網站管理人員給權限</span>
+        <h3 style="margin-top:8px">Search Console 看自己的課程</h3>
+        <ol class="ordered">
+          <li>進入已驗證的中原推廣站資源，點「成效」的搜尋結果。選最近 28 天，新增「網頁」篩選，貼正式課程網址。再看「查詢」。</li>
+          <li>記下期間、查詢字、曝光、點擊及點閱率，保留畫面或匯出。優先看與課程吻合、已有曝光但少點擊的字。比對的是同頁、同樣天數與相近招生階段。</li>
+          <li>零曝光或疑似找不到頁面時，貼到「網址審查」。若有索引或轉址問題，把狀態和網址交網站管理人員。</li>
+        </ol>
+        <p class="small">沒權限先做左邊公開查詢，把資料交給有權限的同仁。只有課務核准的內容由網站管理人員更新。</p>
+        <p class="small"><a href="https://search.google.com/search-console/" target="_blank" rel="noopener">開啟 Search Console</a>　<a href="https://support.google.com/webmasters/answer/10268906?hl=zh-Hant" target="_blank" rel="noopener">成效報表說明</a>　<a href="https://support.google.com/webmasters/answer/9012289?hl=zh-Hant" target="_blank" rel="noopener">網址審查說明</a></p>
+      </article>
+    </div>
+    <div class="twocol" style="margin-top:12px">
+      <article class="card"><h3>這幾種數字，接著做什麼</h3>
+        <ul class="short-list">
+          <li><strong>有相關曝光、少點擊。</strong>先改一個頁面標題，寫清地區、課型或受眾。可用「中壢兒童 AI 繪圖冬令營｜中原大學推廣教育」，再由課務確認內容完全符合。</li>
+          <li><strong>點進去，卻一直問同一件事。</strong>先補最常被問的接送、上課時間、師資、資格或報名費。跨梯次用一個穩定的課程分類入口，再連到可售班。</li>
+          <li><strong>手機太慢或無法報名。</strong>用 PageSpeed Insights 貼同一網址，看手機報告與最大問題，寫給網站同仁。再用兩支手機實走報名與付款。</li>
+        </ul>
+        <p class="small"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw" target="_blank" rel="noopener">Google SEO 入門</a>　<a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">PageSpeed Insights</a></p>
+      </article>
+      <article class="card"><h3>回看日期先寫下來</h3>
+        <p>第一週確認改版、手機報名與點擊開始有沒有資料。有足夠資料再用 14–28 天的相近期間比較。從 Google 進站的人是否詢問或付費，由網站與校方訂單核對。</p>
+        <p class="small">Search Console 看搜尋曝光與點擊。已安裝的 GA4 看來源工作階段。學費、退款與付費席以校方對帳為準。資料少，決策欄就記「資料不足，再觀察」。</p>
+        <p class="small">校方若已有可用 Google Ads 帳戶，才考慮關鍵字規劃工具。Google 說明基本功能需要完成帳戶和帳單設定，零預算首週用公開搜尋、Trends 加 Search Console 就夠。 <a href="https://support.google.com/google-ads/answer/7337243?hl=zh-Hant" target="_blank" rel="noopener">關鍵字規劃工具條件</a></p>
+        <a class="btn secondary" href="#decisions">去記這次 SEO 決定</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="dm" class="region" aria-labelledby="dm-title">
+    <div class="section-head"><div><h2 id="dm-title">紙本 DM，從印出去追到收款</h2><p>先用現有版型和有人管理的兩個點，每個點用不同 QR。第一輪先測小量，點位有人願意收再放。</p></div></div>
+    <div class="decision-flow" aria-label="紙本 DM 印製與追蹤流程">
+      <div class="card"><strong>① 先選一班</strong><p>班名、適合對象、時間、費用、截止、校方電話與一個 QR。</p></div>
+      <div class="card"><strong>② 每點一個碼</strong><p>櫃台用 <code>desk_01</code>，活動桌用 <code>event_01</code>。把明碼也印在紙上。</p></div>
+      <div class="card"><strong>③ 先印一張</strong><p>實尺寸試印，用兩支手機掃。核對日期、網址與付款入口。</p></div>
+      <div class="card"><strong>④ 第七天對帳</strong><p>記發出張數、來源詢問、有效付費席、退款和印刷費。</p></div>
+    </div>
+    <div class="twocol">
+      <article class="card"><h3>兩個點，做成兩張不同的 QR</h3>
+        <ol class="ordered">
+          <li>到下方「來源連結」，選課程及「紙本 DM」。輸入 <code>desk_01</code>，複製連結並用 Chrome 開啟。</li>
+          <li>Chrome 選單「投放、儲存及分享」→「建立 QR code」→下載。放進校方版型或 Canva 免費模板，再把 <code>desk_01</code> 印在旁邊。</li>
+          <li>換 <code>event_01</code> 再做一張，同一班用相同文案，方便比較地點。首輪可試兩點各 10–15 張，先用現有印量。</li>
+          <li>實掃時查連結有沒有進到正確班。若網址重新導向導致追蹤參數消失，櫃台一律問「在哪裡拿到？紙上代碼是什麼？」。</li>
+        </ol>
+        <p class="small"><a href="#source-link-title">產生 DM 連結</a>　<a href="https://support.google.com/chrome/answer/10051760?hl=zh-Hant" target="_blank" rel="noopener">Chrome QR 操作</a>　<a href="https://www.canva.com/templates/" target="_blank" rel="noopener">Canva 免費模板入口</a></p>
+      </article>
+      <article class="card"><h3>怎麼決定補印、移動或收回</h3>
+        <ul class="short-list">
+          <li><strong>有付費、又有空位。</strong>先補有效的點，重印前算總印刷費除以可核對的淨付費席，並跟每席可接受成本比。</li>
+          <li><strong>有人問、沒下單。</strong>先查價格、時段或報名頁。只改一項再測。</li>
+          <li><strong>本週零詢問、零付費。</strong>先查實際有無發出、QR 是否正常。確認後移動或停印。到期、滿班或錯價即撤。</li>
+        </ul>
+        <p class="small">示範，兩個點加總實際印刷花 NT$60、可核對 2 席，印刷費每席 NT$30，另外記設計與分發工時。未裝 GA4 時仍可手記紙本代碼。GA4 工作階段、掃碼、詢問及付費各自記錄。</p>
+        <p id="dm-template" class="snippet">點位／代碼｜放置日｜印幾張／實發幾張｜印刷費｜工時
+GA4 來源工作階段（有資料才填）｜有效詢問｜淨付費席｜淨收｜下一步／回看日</p>
+        <button class="btn secondary" type="button" data-copy="dm-template">複製紙本登記格式</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="decisions" class="region" aria-labelledby="decisions-title">
+    <div class="section-head"><div><h2 id="decisions-title">每個決定都有一條紀錄</h2><p>開做、改做法、加碼、停掉都留一筆。回看時用同一測試代號新增結果，原先的想法仍看得到。</p></div></div>
+    <div class="decision-flow" aria-label="如何留下決策證據">
+      <div class="card"><strong>① 證據從哪裡來</strong><p>工具、網址或表格、日期、指標與數字。</p></div>
+      <div class="card"><strong>② 打算改哪一項</strong><p>班級、渠道、素材或預算，由誰負責。</p></div>
+      <div class="card"><strong>③ 何時判斷</strong><p>先寫回看日與要達到的數字，並保留改前基準。</p></div>
+      <div class="card"><strong>④ 有結果就追加</strong><p>用同一代號寫實績與理由，主管決定保留、修改、加碼或停止。</p></div>
+    </div>
+    <div class="panel">
+      <form id="decision-form">
+        <h3 id="decision-form-title">新增一筆決策</h3>
+        <p class="small">範例只示範怎麼填。請寫彙總數字和內部表格位置。姓名、電話等學員資料留在校方原系統。</p>
+        <div class="fields">
+          <label class="field">紀錄日<input data-decision="date" type="date" required></label>
+          <label class="field">測試代號<input data-decision="code" type="text" maxlength="25" pattern="[A-Za-z0-9_\-]+" required placeholder="例 dm_desk_01"><small>英文字母、數字、底線或連字號。</small></label>
+          <label class="field">管道<select data-decision="channel" required><option value="SEO">SEO／官網</option><option value="Threads">Threads</option><option value="FB/IG">Facebook／Instagram</option><option value="LINE">官方 LINE</option><option value="EDM">EDM</option><option value="紙本 DM">紙本 DM／QR</option><option value="企業">企業開發</option><option value="廣告">小額廣告</option><option value="其他">課務／櫃台／其他</option></select></label>
+          <label class="field">這次的決定<select data-decision="action" required><option>開始測試</option><option>記回看結果</option><option>保留</option><option>修改</option><option>加碼</option><option>停止</option><option>資料不足</option></select></label>
+          <label class="field">負責人或職務<input data-decision="owner" type="text" maxlength="40" required placeholder="例 工讀生＋櫃台"></label>
+          <label class="field">下次回看<input data-decision="reviewDate" type="date"><small>開始、修改或加碼時請填。</small></label>
+          <label class="field wide-field">課程與這次只改什麼<input data-decision="change" type="text" maxlength="140" required placeholder="例 AI 營，先在校內櫃台試發 12 張"></label>
+          <label class="field wide-field">證據或實績<input data-decision="evidence" type="text" maxlength="240" required placeholder="例 官網有位，櫃台 12/09 記錄。或收款表 12/09–12/15 有效 1 席"></label>
+          <label class="field wide-field">判斷標準或決定理由<input data-decision="rule" type="text" maxlength="220" required placeholder="例 七天至少 1 席且有空位才補印，印刷費上限 NT$60"></label>
+        </div>
+        <div class="actions"><button class="btn darkbtn" type="submit">儲存一筆</button><button class="btn secondary" type="button" id="decision-example" aria-expanded="false" aria-controls="decision-example-text">看紙本與 SEO 填寫例</button></div>
+        <p id="decision-form-status" class="small" role="status" style="margin:8px 0 0"></p>
+        <div id="decision-example-text" class="notice" hidden>
+          <p><strong>紙本示範。</strong>用 <code>dm_desk_01</code> 記錄測試。櫃台放 12 張、七天有 1 席才評估補印。第七天同代號新增「保留」，附發出張數、訂單彙總與核對期間。</p>
+          <p><strong>SEO 示範。</strong>用 <code>seo_ai_01</code> 記改標題。假設最近 28 天 120 曝光、3 點擊，先保留基準畫面。14–28 天後用同代號記同頁的曝光、點擊、詢問。期間差異大就選「資料不足」。</p>
+        </div>
+      </form>
+      <div class="log-toolbar">
+        <label class="field">按測試代號篩選<input id="decision-filter" type="search" maxlength="25" placeholder="例 dm_desk_01"></label>
+        <button class="btn secondary" id="decision-copy-last" type="button" disabled>複製最新一筆</button>
+        <button class="btn secondary" id="decision-copy" type="button" disabled>複製目前可見紀錄</button>
+      </div>
+      <p id="decision-count" class="small" role="status">尚未有紀錄。</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="決策紀錄，可橫向捲動">
+        <table class="log-table">
+          <caption class="small" style="text-align:left">最新紀錄排在上方</caption>
+          <thead><tr><th scope="col">日期及代號</th><th scope="col">管道與行動</th><th scope="col">證據與判斷標準</th><th scope="col">誰負責、何時回看</th></tr></thead>
+          <tbody id="decision-records"><tr><td colspan="4">有第一筆測試時，填上方表單。</td></tr></tbody>
+        </table>
+      </div>
+      <p class="storage" id="decision-storage">每班指定一人彙整。第一次用「複製目前可見紀錄」建立共用表的欄名，之後用「複製最新一筆」接在最後一列。HTML 的紀錄留在同一瀏覽器，換裝置前請先貼到共用表。</p>
+    </div>
+  </section>
+
+  <section id="tools" class="region" aria-labelledby="tools-title">
+    <div class="section-head"><div><h2 id="tools-title">免費與既有工具總表</h2><p>用前確認校方權限與方案用量。先選今天用得到的工具，每個管道只指定一人記數字。</p></div></div>
+    <div class="threecol">
+      <article class="card tool"><h3>Threads ＋既有 FB／IG</h3><p>每天一個可回答的課題、一個主推班。Meta 提供的成效資料可看瀏覽與互動，付款以校方對帳為準。</p><a href="https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/" target="_blank" rel="noopener">Meta 官方 Threads 指南</a></article>
+      <article class="card tool"><h3>官方 LINE ＋既有 EDM</h3><p>用原有管道回覆和提醒。有行銷依據才可群發，依退訂排除。LINE 大量發送受目前方案則數限制。</p><a href="https://tw.linebiz.com/column/LINEOA-2026-Price-Plan/" target="_blank" rel="noopener">查 LINE 方案與免費則數</a></article>
+      <article class="card tool"><h3>手機、校方模板、既有群組</h3><p>手機拍一件作品，Canva 可選免費模板或直接用校方模板。每天把交班文字貼同一個工作群。</p><a href="https://www.canva.com/templates/" target="_blank" rel="noopener">Canva 模板入口</a></article>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <h3>每個工具在哪裡看數字，看到後怎麼做</h3>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="各行銷工具使用與量測總表">
+        <table>
+          <thead><tr><th scope="col">工具與使用條件</th><th scope="col">怎麼操作、記什麼</th><th scope="col">怎麼決定</th></tr></thead>
+          <tbody>
+            <tr><td>Google 搜尋、Trends、PageSpeed<br>公開可查</td><td>搜尋找在地用詞，Trends 找旺季，PageSpeed 貼官網網址看手機表現。</td><td>決定推廣用語、開跑時間或手機頁修正。 <a href="#seo">免費 SEO 實作</a></td></tr>
+            <tr><td>Search Console<br>校方網站權限</td><td>成效 → 網頁 → 查詢。記同頁的搜尋點擊、曝光、點閱率與期間。</td><td>先改善吻合課程、已有曝光卻少點擊的頁面。 <a href="#seo">成效查詢步驟</a></td></tr>
+            <tr><td>GA4 ＋來源連結<br>免費基本版，由校方確認網站已設好</td><td>報表 → 獲客 → 流量開發，查工作階段來源／媒介。要分不同 DM 代碼或素材，請同仁找手動廣告內容 <code>utm_content</code> 維度或匯出。</td><td>判斷哪種入口有帶進站。連結有標記但網站未收資料時，改用櫃台問來源，並看校方訂單。 <a href="https://support.google.com/analytics/answer/12923437?hl=zh-Hant" target="_blank" rel="noopener">流量開發官方說明</a>　<a href="https://support.google.com/analytics/answer/14264492?hl=zh-Hant" target="_blank" rel="noopener">手動報表</a></td></tr>
+            <tr><td>Threads 搜尋、Threads Insights<br>平台登入，洞察看自家帳號</td><td>搜公開求課串。自家帳號在洞察記瀏覽、回覆等可見指標，再統計有效詢問和付費。</td><td>優先留有實際詢問的題目。 <a href="#threads">30 分鐘海巡</a>　<a href="https://about.fb.com/news/2024/08/new-threads-features-for-creators-and-businesses/" target="_blank" rel="noopener">Threads Insights 說明</a></td></tr>
+            <tr><td>Meta Business Suite<br>既有 FB 專頁與 IG 專業帳號權限</td><td>「內容」看同一主題在 FB 與 IG 各自表現，收件匣記有效詢問。再對連結來源和付款。</td><td>只重做真的帶來詢問的題材。平台觸及主要看趨勢。 <a href="https://business.facebook.com/" target="_blank" rel="noopener">開啟 Meta Business Suite</a>　<a href="https://en-gb.facebook.com/business/learn/lessons/meta-business-suite-inbox-insights" target="_blank" rel="noopener">Meta 指標教學</a></td></tr>
+            <tr><td>官方 LINE<br>既有方案，先查則數</td><td>改寫成一對一回覆或對可聯繫名單分眾發送。記送出批次、有效詢問、可核對付款。</td><td>先服務有需求的舊生與已詢問者，根據實績調整發送量。 <a href="https://manager.line.biz/" target="_blank" rel="noopener">LINE 官方帳號管理</a>　<a href="https://tw.linebiz.com/column/LINEOA-2026-Price-Plan/" target="_blank" rel="noopener">台灣方案與則數</a></td></tr>
+            <tr><td>校方 EDM<br>沿用現有系統和可用名單</td><td>一封主推一班、一個可追蹤連結。記分眾、送達、可用的點擊數、詢問、訂單與退訂。</td><td>有送達沒點擊，先改標題或主入口其中一項。有點擊沒付款就先修報名。拒絕行銷者排除。</td></tr>
+            <tr><td>Canva 免費模板、Chrome QR、校方印量</td><td>做單班 DM，用每點專用碼，記發出量、印費、詢問與有效付費。</td><td>看哪個點真的有人問或付費，再決定補印或撤掉。 <a href="#dm">紙本 DM 操作</a></td></tr>
+            <tr><td>桃園決標查詢、公司總機、校方政府課訊</td><td>抄公開的公司、工程與總機，電話問窗口、初回訓、人數和期程。記有效需求與實際入帳。</td><td>優先追已確認窗口、近期有梯次可配的公司。 <a href="#courses">到課程打法選企業課</a>　<a href="https://gpis.tycg.gov.tw/PwbTycg_Info/Home/ContractOperationInfo" target="_blank" rel="noopener">桃園決標</a></td></tr>
+            <tr><td>校方共用表或既有工作群、校方收款帳</td><td>共用表至少有「決策」「渠道紀錄」「每週對帳」三頁。把本頁決策複製貼到共用表。財務按週填總收、退款及有效付費席。</td><td>依實付和工時安排下一週。可用既有 Excel 或校方已核准的 Google 試算表。 <a href="https://workspace.google.com/products/sheets/" target="_blank" rel="noopener">Google 試算表</a>　<a href="#results">七天回報</a>　<a href="#decisions">決策紀錄</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details>
+        <summary>複製每天共用的管道紀錄格式</summary>
+        <p class="small">每個管道交一行。把「瀏覽、觸及、實發張數」寫在各自欄位或備註，按同一指標比較。付款由校方對帳，每席按團隊約定的主來源記一次。來源無法核對就填「未知」。</p>
+        <p class="snippet" id="channel-template">日期範圍｜課程代號｜管道／素材或紙本碼｜曝光或實發張數｜點擊或工作階段｜有效詢問｜有效付費席｜淨收｜支出｜工時｜證據位置｜決策代號</p>
+        <button class="btn secondary" type="button" data-copy="channel-template">複製共用紀錄格式</button>
+      </details>
+    </div>
+    <div class="twocol" style="margin-top:14px">
+      <div class="panel">
+        <h3 id="source-link-title">一個專用連結，方便回查來源</h3>
+        <p class="small">選一個已核對的官網課程，產出免費的來源標記連結。紙本沿用櫃台或校內活動，放一個專用 QR 並以手機實掃。沒有網站追蹤權限時，在櫃台詢問來源。</p>
+        <label class="field">官網課程
+          <select id="utm-course">
+            <option value="115580046">AI 繪圖營 115580046</option>
+            <option value="115511290">Excel 初階 115511290</option>
+            <option value="115511289">Power BI 115511289</option>
+            <option value="115511056">日語 L0 115511056</option>
+            <option value="1155B0002">工地主任 1155B0002</option>
+            <option value="manual">輸入其他課程代碼</option>
+          </select>
+        </label>
+        <label class="field" id="utm-manual-field" hidden>其他官網課程代碼<input id="utm-manual" type="text" maxlength="9" placeholder="正式課程網址最後一段" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+        <div class="fields">
+          <label class="field">來源<select id="utm-channel"><option value="threads">Threads</option><option value="line_oa">官方 LINE</option><option value="edm">EDM</option><option value="ig">Instagram</option><option value="fb">Facebook</option><option value="dm">紙本 DM</option><option value="counter_qr">櫃台 QR</option><option value="corporate">企業聯絡</option></select></label>
+          <label class="field">素材或擺放點編號<input id="utm-content" type="text" value="reply_01" maxlength="32" autocomplete="off" spellcheck="false"></label>
+        </div>
+        <textarea class="summary-text" id="utm-result" rows="2" style="min-height:65px" aria-label="產生的來源連結" readonly></textarea>
+        <p class="small" id="utm-hint" aria-live="polite">用小寫英數、底線或連字號，網址勿放學員個資。</p>
+        <div class="actions"><button class="btn secondary" type="button" data-copy="utm-result" id="utm-copy">複製連結</button><a id="utm-open" class="btn secondary" href="https://oce.cycu.edu.tw/course/detail/115580046/" target="_blank" rel="noopener">驗證目標頁</a></div>
+      </div>
+      <div class="panel">
+        <h3>公開盤點說明為什麼先縮成幾班</h3>
+        <p class="chart-context">2026/12/09 兩個官網入口，以課程代碼去重的 799 筆公開紀錄。</p>
+        <div aria-label="公開課程狀態分布。招生中 469，確定開班 294，滿班 4，不開班 32。">
+          <div class="chart-row"><span>招生中</span><div class="track"><span class="fill" style="--w:100%"></span></div><span>469</span></div>
+          <div class="chart-row"><span>確定開班</span><div class="track"><span class="fill blue" style="--w:62.69%"></span></div><span>294</span></div>
+          <div class="chart-row"><span>滿班</span><div class="track"><span class="fill gold" style="--w:.853%"></span></div><span>4</span></div>
+          <div class="chart-row"><span>不開班</span><div class="track"><span class="fill grey" style="--w:6.82%"></span></div><span>32</span></div>
+        </div>
+        <p class="small">以最多一列為比例尺。此圖含年前、年後及公告項目，與校方實際剩餘名額分開。兩個入口原始合計 821 筆，去重後 799 筆。</p>
+        <p class="notice">兩個人也能先做　選已開班尚有空位，或只差少量人能成班、整班仍有利潤的梯次。每班只做一個主要報名入口。</p>
+        <p class="small" style="margin-top:10px"><a href="https://oce.cycu.edu.tw/search/?all=1" target="_blank" rel="noopener">中原公開課程</a>　<a href="https://oce.cycu.edu.tw/search/?status=ongoing" target="_blank" rel="noopener">開課中篩選</a></p>
+      </div>
+    </div>
+    <details class="panel" style="margin-top:14px">
+      <summary>桃園競品怎麼看，三個有用例子</summary>
+      <p class="small">取自 2026/12/09 的官方公開樣本。每週只比同類課的對象、日期、時數、總價、補助條件與報名狀態。</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">學校與公開樣本</th><th scope="col">公告價</th><th scope="col">我們先把什麼寫清楚</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://lifelong.yzu.edu.tw/2027_WinterCamp/index.html" target="_blank" rel="noopener">元智　中學生英語冬令營</a></td><td>NT$6,800</td><td>不同年齡的孩子適合哪班、接送時段、會完成什麼。</td></tr>
+            <tr><td><a href="https://eec.uch.edu.tw/web3/index3.asp?cid=318235" target="_blank" rel="noopener">健行　AI 驅動 Excel BI 與 Power BI</a></td><td>NT$8,190</td><td>先確認補助與自付額，再比較時數、入門程度和報表成果。</td></tr>
+            <tr><td><a href="https://taoyuan.sce.pccu.edu.tw/search?key=%E9%9B%B6%E5%9F%BA%E7%A4%8E" target="_blank" rel="noopener">文大桃園　Canva 視覺設計實戰入門</a></td><td>NT$4,000</td><td>說清楚適合誰、有沒有實作、上課時間。公告日期已到，請查新梯次。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <details class="panel" style="margin-top:14px">
+      <summary>完整來源、日期與使用規則</summary>
+      <div class="source-grid">
+        <div><strong>中原課程與日期</strong><ul>
+          <li><a href="https://oce.cycu.edu.tw/search/?all=1" target="_blank" rel="noopener">中原公開課程清單</a>與 <a href="https://oce.cycu.edu.tw/search/?status=ongoing" target="_blank" rel="noopener">開課中篩選</a>，12/09 台北時間擷取。</li>
+          <li><a href="https://oce.cycu.edu.tw/course/list/C1001/" target="_blank" rel="noopener">中原冬令營</a>與<a href="https://oce.cycu.edu.tw/course/detail/115580046/" target="_blank" rel="noopener">個別營隊優惠</a>，先查適用梯次。</li>
+          <li><a href="https://www.dgpa.gov.tw/information?pid=13114&amp;uid=83" target="_blank" rel="noopener">人事行政總處 2027 年行事曆</a>，2/4 起為政府機關春節連假。</li>
+        </ul></div>
+        <div><strong>免費管道與追蹤</strong><ul>
+          <li><a href="https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/" target="_blank" rel="noopener">Meta Threads 發文與回覆建議</a>、<a href="https://about.fb.com/news/2024/08/new-threads-features-for-creators-and-businesses/" target="_blank" rel="noopener">Threads Insights 指標</a>。</li>
+          <li><a href="https://tw.linebiz.com/column/LINEOA-2026-Price-Plan/" target="_blank" rel="noopener">LINE 台灣官方帳號方案</a>。</li>
+          <li><a href="https://support.google.com/analytics/answer/10917952" target="_blank" rel="noopener">Google 來源連結說明</a>、<a href="https://ga-dev-tools.google/campaign-url-builder/" target="_blank" rel="noopener">官方連結產生器</a>。</li>
+        </ul></div>
+        <div><strong>公務查詢與資料使用</strong><ul>
+          <li><a href="https://gpis.tycg.gov.tw/PwbTycg_Info/Home/ContractOperationInfo" target="_blank" rel="noopener">桃園政府採購決標查詢</a>、<a href="https://www.pcc.gov.tw/content/index?eid=271&amp;lang=1&amp;type=C" target="_blank" rel="noopener">工程會品管班資訊</a>。</li>
+          <li><a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&amp;flno=20" target="_blank" rel="noopener">個資法第 20 條</a>。使用有行銷依據的名單，首次行銷提供免費拒絕方式，拒絕後停止。</li>
+          <li>七天目標、範例獲客成本與小額測試上限都是工作假設。營運實績從校方對帳填入。</li>
+        </ul></div>
+      </div>
+    </details>
+  </section>
+  <textarea id="copy-fallback" class="summary-text" aria-label="複製文字" hidden readonly></textarea>
+  <p id="action-status" class="small" role="status" aria-live="polite"></p>
+</main>
+<footer><div class="shell"><span>中原推廣教育　小團隊招生作戰台</span><span>內部使用　資料口徑 2026/12/09</span></div></footer>
+<script>
+(() => {
+  "use strict";
+
+  const find = id => document.getElementById(id);
+  const fields = [...document.querySelectorAll("[data-field]")];
+  const checks = [...document.querySelectorAll("[data-check]")];
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const formatter = new Intl.NumberFormat("zh-TW");
+  const format = value => value === null ? "待填" : formatter.format(value);
+  const cash = value => value === null ? "待填" : (value < 0 ? "−" : "") + "NT$" + format(Math.abs(value));
+  const count = (value, unit) => value === null ? "待填" : format(value) + " " + unit;
+  const storageKey = "cycu-enrollment-dashboard-v1";
+  const goalKeys = {leads: "goalLeads", seats: "goalSeats", corp: "goalCorp"};
+  const goalDefaults = {goalLeads: 10, goalSeats: 3, goalCorp: 2};
+  const demo = {
+    start: "2026-12-09", end: "2026-12-15", leads: 12, seats: 4, receipts: 15000,
+    refunds: 1000, spend: 0, hours: 10.5, corp: 2, thread: 2, corpCash: 3000,
+    next: "示範：AI 營常被問接送時間，補上接送圖，明天追兩筆未付。"
+  };
+  const media = {
+    threads: "organic_social", ig: "organic_social", fb: "organic_social",
+    line_oa: "messaging", edm: "email", dm: "qr", counter_qr: "qr", corporate: "referral"
+  };
+  let demoVisible = false;
+  let messageTimer;
+
+  function reportStorageIssue() {
+    find("storage-tip").textContent = "目前瀏覽器未能儲存填寫內容。關頁前先複製回報到既有工作群。";
+  }
+
+  function restore() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (!saved) return;
+      fields.forEach(input => {
+        const value = saved.fields?.[input.dataset.field];
+        if (typeof value !== "string") return;
+        const original = input.value;
+        input.value = input.type === "text" ? value.slice(0, input.maxLength) : value;
+        if (!input.validity.valid || (value !== "" && input.value === "")) input.value = original;
+      });
+      checks.forEach(input => { input.checked = saved.checks?.[input.dataset.check] === true; });
+    } catch {
+      reportStorageIssue();
+    }
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({
+        fields: Object.fromEntries(fields.filter(input => input.validity.valid).map(input => [input.dataset.field, input.value])),
+        checks: Object.fromEntries(checks.map(input => [input.dataset.check, input.checked]))
+      }));
+    } catch {
+      reportStorageIssue();
+    }
+  }
+
+  function readFields() {
+    return Object.fromEntries(fields.map(input => {
+      const value = input.value.trim();
+      const number = input.valueAsNumber;
+      return [input.dataset.field, value && input.validity.valid
+        ? (input.type === "number" ? (Number.isFinite(number) ? number : null) : value)
+        : null];
+    }));
+  }
+
+  function bar(id, value, total) {
+    const percent = value === null || !total ? 0 : Math.min(100, 100 * value / total);
+    find(id).style.setProperty("--w", percent + "%");
+  }
+
+  function progressText(value, goal) {
+    return (value === null ? "—" : format(value)) + " / " + (goal === null ? "—" : format(goal));
+  }
+
+  function renderChecklist() {
+    const complete = checks.filter(input => input.checked).length;
+    find("check-msg").textContent = complete + " / " + checks.length + " 項完成";
+    find("check-progress").value = complete;
+  }
+
+  function renderResults(actual) {
+    const stats = demoVisible ? {...demo, ...goalDefaults} : actual;
+    const net = stats.receipts === null || stats.refunds === null ? null : stats.receipts - stats.refunds;
+    find("stat-net").textContent = cash(net);
+    find("stat-net").parentElement.classList.toggle("neg", net !== null && net < 0);
+    find("stat-seats").textContent = count(stats.seats, "席");
+    find("stat-spend").textContent = cash(stats.spend);
+    find("stat-hours").textContent = count(stats.hours, "小時");
+    Object.entries(goalKeys).forEach(([key, goal]) => {
+      find("ratio-" + key).textContent = progressText(stats[key], stats[goal]);
+      bar("bar-" + key, stats[key], stats[goal]);
+    });
+
+    const issues = [];
+    if (!demoVisible) {
+      if (!stats.start || !stats.end || stats.end < stats.start) issues.push("請填正確的起日和截止日。");
+      if (stats.receipts !== null && stats.corpCash !== null && stats.corpCash > stats.receipts) issues.push("企業已入帳不可超過全部收款。");
+      if (stats.seats !== null && stats.thread !== null && stats.thread > stats.seats) issues.push("Threads 付費席不可超過全部有效付費席。");
+      if (fields.some(input => !input.validity.valid && input.closest("#results"))) issues.push("請檢查紅框欄位的數值。");
+    }
+    const warning = find("report-warning");
+    warning.hidden = !issues.length;
+    warning.textContent = issues.join(" ");
+
+    const ready = [stats.receipts, stats.refunds, stats.seats, stats.spend, stats.hours].every(value => value !== null);
+    const label = demoVisible ? "七天招生回報｜示範" : ready && !issues.length ? "七天招生回報" : "七天招生回報｜核對中";
+    const date = value => value ? value.replaceAll("-", "/") : "待填";
+    const report = [
+      label + "｜" + date(stats.start) + "～" + date(stats.end),
+      "淨收 " + cash(net) + "（已收 " + cash(stats.receipts) + "，已退 " + cash(stats.refunds) + "）",
+      "有效付費席 " + progressText(stats.seats, stats.goalSeats) + "｜有效詢問 " + progressText(stats.leads, stats.goalLeads),
+      "新支出 " + cash(stats.spend) + "｜工時 " + count(stats.hours, "小時"),
+      "Threads 對得到的付費席 " + count(stats.thread, "席") + "｜企業有效需求 " + progressText(stats.corp, stats.goalCorp) + " 家",
+      "企業已入帳 " + cash(stats.corpCash) + "，已含在總收款",
+      "下一步　" + (stats.next || "待填"),
+      ...issues
+    ].join("\n");
+    find("boss-report").value = report;
+    find("print-summary").textContent = report;
+    const toggle = find("demo-toggle");
+    toggle.setAttribute("aria-pressed", String(demoVisible));
+    toggle.textContent = demoVisible ? "回到實績" : "看示範數字";
+    find("demo-alert").hidden = !demoVisible;
+    find("report-copy").disabled = demoVisible || Boolean(issues.length);
+    find("print").disabled = demoVisible || Boolean(issues.length);
+    find("reset-week").disabled = demoVisible;
+  }
+
+  function renderPlan(data) {
+    const {lastYear, increase, baseline, unit, capacity} = data;
+    const target = lastYear === null || increase === null ? null : Math.round(lastYear * (1 + increase / 100));
+    const gap = target === null || baseline === null ? null : Math.max(0, target - baseline);
+    const seats = gap === 0 ? 0 : gap === null || unit === null ? null : Math.ceil(gap / unit);
+    find("calc-target").textContent = cash(target);
+    find("calc-gap").textContent = cash(gap);
+    find("calc-seats").textContent = count(seats, "席");
+    let note = "填完目標、每席淨收和可售席，可判斷班級夠不夠賣。";
+    if (seats === 0) {
+      note = "按這組基線已達目標。請持續對帳。";
+    } else if (seats !== null && capacity !== null) {
+      note = capacity < seats
+        ? "現在可售 " + count(capacity, "席") + "，比目標少 " + count(seats - capacity, "席") + "。先調整梯次或目標。"
+        : "現在可售 " + count(capacity, "席") + "，可容納這次的 " + count(seats, "席") + "目標。";
+    }
+    bar("capacity-bar", seats === 0 ? 1 : capacity, seats === 0 ? 1 : seats);
+    find("capacity-note").textContent = note;
+  }
+
+  function render() {
+    fields.forEach(input => {
+      if (input.closest("#results")) input.disabled = demoVisible;
+    });
+    const actual = readFields();
+    renderChecklist();
+    renderResults(actual);
+    renderPlan(actual);
+  }
+
+  function selectTab(tab, focus) {
+    tabs.forEach(button => {
+      const selected = button === tab;
+      button.setAttribute("aria-selected", String(selected));
+      button.tabIndex = selected ? 0 : -1;
+      find(button.getAttribute("aria-controls")).hidden = !selected;
+    });
+    if (focus) tab.focus();
+  }
+
+  function renderLink() {
+    const selected = find("utm-course").value;
+    const manual = selected === "manual";
+    const id = manual ? find("utm-manual").value.trim().toUpperCase() : selected;
+    const source = find("utm-channel").value;
+    const content = find("utm-content").value;
+    const hint = find("utm-hint");
+    const link = find("utm-open");
+    find("utm-manual-field").hidden = !manual;
+    const validCode = /^\d{3}[0-9A-Z]{6}$/.test(id);
+    const valid = /^[a-z0-9_-]{1,32}$/.test(content) && validCode && Object.hasOwn(media, source);
+    hint.textContent = !validCode ? "請填 9 碼官網課程代碼，開頭三碼是數字。"
+      : !valid ? "素材編號請用 1–32 個小寫英數、底線或連字號。"
+      : "用小寫英數、底線或連字號，網址勿放學員個資。";
+    find("utm-copy").disabled = !valid;
+    link.hidden = !valid;
+    if (!valid) {
+      find("utm-result").value = "";
+      link.removeAttribute("href");
+      return;
+    }
+    const url = new URL("https://oce.cycu.edu.tw/course/detail/" + id + "/");
+    url.search = new URLSearchParams({utm_source: source, utm_medium: media[source], utm_campaign: "cycu_winter_2027", utm_content: content}).toString();
+    find("utm-result").value = url.href;
+    link.href = url.href;
+  }
+
+  async function copy(text) {
+    if (!text) return;
+    const status = find("action-status");
+    const fallback = find("copy-fallback");
+    const trigger = document.activeElement;
+    clearTimeout(messageTimer);
+    status.textContent = "";
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error("Clipboard API unavailable");
+      await navigator.clipboard.writeText(text);
+    } catch {
+      fallback.value = text;
+      fallback.hidden = false;
+      fallback.focus({preventScroll: true});
+      fallback.select();
+      let copied = false;
+      try { copied = document.execCommand?.("copy"); } catch {}
+      if (!copied) {
+        fallback.scrollIntoView({block: "center"});
+        status.textContent = "文字已選取。請按 Ctrl+C 或 Command+C 複製，手機可長按選取。";
+        return;
+      }
+      trigger?.focus({preventScroll: true});
+    }
+    fallback.hidden = true;
+    status.textContent = "已複製，可以貼到工作群。";
+    messageTimer = setTimeout(() => { status.textContent = ""; }, 3400);
+  }
+
+  function setupDecisions() {
+    const form = find("decision-form");
+    const inputs = [...form.querySelectorAll("[data-decision]")];
+    const inputByKey = Object.fromEntries(inputs.map(input => [input.dataset.decision, input]));
+    const table = find("decision-records");
+    const filter = find("decision-filter");
+    const status = find("decision-form-status");
+    const copyAll = find("decision-copy");
+    const copyLast = find("decision-copy-last");
+    const key = "cycu-enrollment-decisions-v1";
+    const columns = [
+      ["date", "紀錄日"], ["code", "測試代號"], ["channel", "管道"], ["action", "這次的決定"],
+      ["change", "課程與改動"], ["evidence", "證據或實績"], ["rule", "判斷標準或理由"],
+      ["owner", "負責人"], ["reviewDate", "下次回看"]
+    ];
+    const datePattern = /^\d{4}-\d{2}-\d{2}$/;
+    const codePattern = /^[a-z0-9_-]{1,25}$/;
+    const needsReview = new Set(["開始測試", "修改", "加碼"]);
+    let records = [];
+    let storageAvailable = true;
+
+    function storageIssue() {
+      storageAvailable = false;
+      find("decision-storage").textContent = "目前瀏覽器未能保存決策。請在關閉或重新整理前複製到共用表。";
+    }
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(key));
+      if (Array.isArray(saved)) {
+        records = saved.filter(entry => entry && columns.every(([field]) => typeof entry[field] === "string")
+          && codePattern.test(entry.code) && datePattern.test(entry.date));
+      }
+    } catch {
+      storageIssue();
+    }
+
+    function visibleRecords() {
+      const query = filter.value.trim().toLowerCase();
+      return records.filter(entry => entry.code.includes(query));
+    }
+
+    function display() {
+      const shown = visibleRecords();
+      copyAll.disabled = shown.length === 0;
+      copyLast.disabled = records.length === 0;
+      find("decision-count").textContent = records.length
+        ? "顯示 " + shown.length + " 筆，共 " + records.length + " 筆。"
+        : "尚未有紀錄。";
+      table.replaceChildren();
+      if (!shown.length) {
+        const cell = table.insertRow().insertCell();
+        cell.colSpan = 4;
+        cell.textContent = records.length ? "沒有符合的代號。" : "有第一筆測試時，填上方表單。";
+        return;
+      }
+      shown.forEach(entry => {
+        const row = table.insertRow();
+        [
+          entry.date + "\n" + entry.code,
+          entry.channel + "｜" + entry.action + "\n" + entry.change,
+          "證據　" + entry.evidence + "\n判斷　" + entry.rule,
+          entry.owner + "\n回看　" + (entry.reviewDate || "待定")
+        ].forEach(value => { row.insertCell().textContent = value; });
+      });
+    }
+
+    function spreadsheetCell(value) {
+      const plain = value.replace(/[\t\r\n]+/g, " ").trim();
+      return /^[=+@-]/.test(plain) ? "'" + plain : plain;
+    }
+
+    function exportRows(entries, header) {
+      const rows = entries.map(entry => columns.map(([field]) => spreadsheetCell(entry[field])).join("\t"));
+      if (header) rows.unshift(columns.map(([, title]) => title).join("\t"));
+      return rows.join("\n");
+    }
+
+    inputByKey.date.value = new Intl.DateTimeFormat("sv-SE", {timeZone: "Asia/Taipei"}).format(new Date());
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const entry = Object.fromEntries(inputs.map(input => [input.dataset.decision, input.value.trim()]));
+      entry.code = entry.code.toLowerCase();
+      const missing = inputs.find(input => input.required && !entry[input.dataset.decision]);
+      if (missing) {
+        status.textContent = "請把必要欄位填完整。";
+        missing.focus();
+        return;
+      }
+      if (!codePattern.test(entry.code)) {
+        status.textContent = "代號請用 1–25 個英文字母、數字、底線或連字號。";
+        inputByKey.code.focus();
+        return;
+      }
+      if (!datePattern.test(entry.date) || (entry.reviewDate && !datePattern.test(entry.reviewDate))) {
+        status.textContent = "請核對日期格式。";
+        return;
+      }
+      if ((needsReview.has(entry.action) && !entry.reviewDate) || (entry.reviewDate && entry.reviewDate < entry.date)) {
+        status.textContent = "請填紀錄日當天或之後的回看日期。";
+        inputByKey.reviewDate.focus();
+        return;
+      }
+      records.unshift(entry);
+      if (storageAvailable) {
+        try { localStorage.setItem(key, JSON.stringify(records)); } catch { storageIssue(); }
+      }
+      filter.value = "";
+      ["change", "evidence", "rule", "reviewDate"].forEach(field => { inputByKey[field].value = ""; });
+      display();
+      status.textContent = storageAvailable
+        ? "已儲存 " + entry.code + "。可複製最新一筆到共用表。"
+        : "已暫留 " + entry.code + "。關頁前請先複製最新一筆。";
+    });
+    filter.addEventListener("input", display);
+    copyAll.addEventListener("click", () => copy(exportRows(visibleRecords(), true)));
+    copyLast.addEventListener("click", () => copy(exportRows(records.slice(0, 1), false)));
+    find("decision-example").addEventListener("click", event => {
+      const example = find("decision-example-text");
+      example.hidden = !example.hidden;
+      event.currentTarget.setAttribute("aria-expanded", String(!example.hidden));
+    });
+    display();
+  }
+
+  fields.forEach(input => input.addEventListener("input", () => { save(); render(); }));
+  checks.forEach(input => input.addEventListener("change", () => { save(); renderChecklist(); }));
+  tabs.forEach((button, index) => {
+    button.addEventListener("click", () => selectTab(button, false));
+    button.addEventListener("keydown", event => {
+      const targets = {ArrowLeft: (index - 1 + tabs.length) % tabs.length, ArrowRight: (index + 1) % tabs.length, Home: 0, End: tabs.length - 1};
+      if (!Object.hasOwn(targets, event.key)) return;
+      event.preventDefault();
+      selectTab(tabs[targets[event.key]], true);
+    });
+  });
+
+  find("demo-toggle").addEventListener("click", () => { demoVisible = !demoVisible; render(); });
+  find("plan-example").addEventListener("click", event => {
+    const example = find("plan-example-text");
+    example.hidden = !example.hidden;
+    event.currentTarget.setAttribute("aria-expanded", String(!example.hidden));
+  });
+  find("print").addEventListener("click", () => {
+    document.body.classList.add("print-report");
+    try { window.print(); } finally { document.body.classList.remove("print-report"); }
+  });
+  find("reset-week").addEventListener("click", () => {
+    if (!window.confirm("先確認已保留本週回報。清空數字後，需要重新填寫。")) return;
+    fields.forEach(input => {
+      if (input.closest("#actual-form")) input.value = "";
+    });
+    save();
+    render();
+    fields.find(input => input.dataset.field === "start").focus();
+  });
+  ["utm-course", "utm-channel", "utm-content", "utm-manual"].forEach(id => find(id).addEventListener("input", renderLink));
+  document.querySelectorAll("[data-copy],[data-text]").forEach(button => {
+    button.addEventListener("click", async () => {
+      const target = button.dataset.copy && find(button.dataset.copy);
+      await copy(button.dataset.text || (target && (target.value ?? target.textContent)));
+    });
+  });
+
+  restore();
+  render();
+  renderLink();
+  setupDecisions();
+})();
+</script>
+</body>
+</html>
