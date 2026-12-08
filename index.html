@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="中原推廣教育小團隊招生作戰台。免費 SEO、Threads 海巡、紙本 DM、決策紀錄、七天實績與年前目標。">
+<meta name="description" content="中原推廣教育小團隊招生作戰台。免費 SEO 量測、招生數字的決策依據、Threads 海巡、紙本 DM 與七天實績。">
 <meta name="color-scheme" content="light">
 <title>小團隊招生作戰台｜中原推廣教育</title>
 <style>
@@ -160,6 +160,37 @@
   .log-table th:nth-child(3){min-width:188px}
   .log-table td{white-space:pre-line}
   .log-table td:first-child{font-variant-numeric:tabular-nums}
+  .guide-header{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:16px}
+  .guide-header h2{max-width:23ch;margin:6px 0 8px}
+  .guide-header p{margin-bottom:0;color:var(--muted);max-width:51ch}
+  .guide-header .actions{flex-shrink:0}
+  .route-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;overflow:hidden;border:1px solid #c8ddd2;border-radius:15px;background:#c8ddd2;margin:0 0 16px}
+  .route-map article{background:#fff;min-width:0;padding:15px}
+  .route-map article:first-child{background:#e7f5ed}
+  .route-map b{font-size:.8rem;color:var(--green)}
+  .route-map strong{display:block;margin:4px 0}
+  .route-map p{margin:0;color:var(--muted);font-size:.85rem}
+  .method-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .method{min-width:0;margin:0;padding:0 14px 12px;border:1px solid var(--line);border-radius:13px;background:#f9fcfa}
+  .method summary{padding:12px 24px 5px 0;min-height:46px;overflow-wrap:normal}
+  .method p{margin:5px 0 9px;font-size:.92rem}
+  .method .small{font-size:.82rem}
+  .method-label{display:inline-block;margin-left:5px;color:var(--muted);font-size:.75rem;font-weight:600}
+  .why-link{display:inline-flex;min-height:37px;align-items:center;font-size:.86rem;font-weight:770}
+  .why-panel{margin-top:14px;background:#f5faf7;padding:13px 16px;border:1px solid #cee2d5;border-left:4px solid #238062;border-radius:12px}
+  .why-panel p:last-child{margin-bottom:0}
+  .measure{background:linear-gradient(155deg,#f8fcf8 0%,#eef6f1 100%)}
+  .measure .chart-row{grid-template-columns:minmax(88px,6.1rem) minmax(20px,1fr) minmax(52px,4rem)}
+  .measure .track{height:12px;background:#dce9e2}
+  .measure .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .measure .notice{padding:9px 11px}
+  .stat-capsule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0 0}
+  .stat-capsule div{border:1px solid #c9e0d0;border-radius:10px;padding:9px 11px;background:white}
+  .stat-capsule dt{font-size:.82rem;color:var(--muted)}
+  .stat-capsule dd{margin:3px 0 0;font-size:1.18rem;font-weight:840;font-variant-numeric:tabular-nums}
+  .rationale-table td:first-child{width:21%;font-weight:790;color:#144f40}
+  .rationale-table td{font-size:.9rem}
+  .professional-note{font-size:.86rem;color:var(--muted);padding-top:7px;margin:0}
   #action-status:not(:empty){position:fixed;bottom:12px;right:12px;z-index:6;max-width:min(340px,calc(100% - 24px));margin:0;padding:10px 15px;background:var(--dark);color:white;border-radius:10px;box-shadow:var(--shadow)}
   #copy-fallback{min-height:76px}
   footer{border-top:1px solid var(--line);padding:19px 0 25px;color:var(--muted);font-size:.87rem}
@@ -194,6 +225,11 @@
     .roadmap{grid-template-columns:1fr}
     .tabs{flex-wrap:wrap;overflow:visible}
     .decision-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .route-map{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .guide-header{display:block}
+    .guide-header .actions{margin-top:12px}
+    .method-grid{grid-template-columns:1fr}
+    .rationale-table{min-width:510px}
     .phase,.phase:nth-child(2),.phase:nth-child(3){border-left:0;border-radius:0;padding:10px 14px}
     .phase:first-child{border-radius:13px 13px 0 0}
     .region{margin-top:28px}
@@ -239,6 +275,7 @@
       <a href="#seo">免費 SEO</a>
       <a href="#dm">紙本 DM</a>
       <a href="#decisions">決策紀錄</a>
+      <a href="#rationale">數字依據</a>
       <a href="#tools">工具</a>
     </nav>
   </div>
@@ -253,6 +290,7 @@
       <div class="actions">
         <a class="btn primary" href="#threads">工讀生從這裡開始</a>
         <a class="btn secondary" href="#results">填老闆回報</a>
+        <a class="btn secondary" href="#seo">查 SEO 數據</a>
       </div>
       <dl class="hero-metrics">
         <div><dd>NT$0</dd><dt>首週建議廣告費</dt></div>
@@ -268,6 +306,7 @@
       <label class="task-check"><input type="checkbox" data-check="try">櫃台用手機走一次報名與付款流程。</label>
       <label class="task-check"><input type="checkbox" data-check="scan">工讀生找 5 則公開求課貼文，交最相關的 2 則。</label>
       <label class="task-check"><input type="checkbox" data-check="owner">指定一位彙整人，決定第 7 天給老闆看哪些數字。</label>
+      <a class="why-link" href="#why-pilot">為什麼先挑幾班、做七天</a>
     </aside>
   </section>
 
@@ -299,6 +338,7 @@
       <div class="phase"><time>第 4–7 天</time><strong>追未付、對帳、留有效的做法</strong><p>找最大流失步驟，只改一項。第七天給老闆看實績。</p></div>
     </div>
     <p class="notice">如果當天只有一名正職和一名工讀生，由工讀生找資料寫草稿，正職處理對外回覆和跟單。課務與財務各給一份核對數字即可。</p>
+    <p class="professional-note">三個角色用一份班表和一位彙整人，才能比較哪個管道帶來付款，也能避免兩個人作同一件事。 <a href="#why-pilot">分工和工時的依據</a></p>
   </section>
 
   <section id="courses" class="region" aria-labelledby="courses-title">
@@ -362,6 +402,7 @@
       </article>
       <textarea id="corp-script" hidden>您好，我是中原大學推廣教育處的＿＿。想請問貴公司工地主任或公共工程品管的派訓，通常由工務、人資還是行政同仁負責？我們想先確認近期是否有人需要初訓或回訓，有需要再提供正式梯次和資格說明。</textarea>
     </div>
+    <p class="professional-note">先問這一班學員或派訓窗口要解決什麼，再挑他們會使用的管道。用同一套素材推所有課，很難知道是課程、內容還是管道出了問題。 <a href="#why-channel">各課型和管道的選擇依據</a></p>
     <details class="panel">
       <summary>企業開發怎麼記，才不會兩人打同一家</summary>
       <p class="small">工讀生把公司名、決標連結、公開總機貼到工作群。主管分派後由一人打，第一次未接可換時段再試一次。對方有需求，承辦人約定下次聯絡日。對方拒絕就標註停止聯絡。</p>
@@ -412,10 +453,12 @@
       <p class="notice warn" style="margin:0"><strong>略過無關串與拒絕行銷的對象。</strong> 遇到未成年資訊、資格、退款或抱怨，交主管或課務。避免重複貼同文、批量私訊，交班只留公開連結和需求摘要。 <a href="https://help.instagram.com/769983657850450" target="_blank" rel="noopener">Threads 使用規範</a></p>
     </div>
     <p class="notice">前 3 天也能看到訊號。每天交班寫「找到幾則、校方實際回了幾則、帶來幾個有效詢問」。貼文本身可記瀏覽和回覆。到第 7 天再用校方對帳確認由 Threads 帶來的付費席。</p>
+    <p class="professional-note">30 分鐘、看 5 則、交 2 則是工時安排。找不到合適的對話就照實回報。 <a href="#why-channel">海巡與企業開發的數字依據</a></p>
   </section>
 
   <section id="results" class="region" aria-labelledby="results-title">
     <div class="section-head"><div><h2 id="results-title">七天回報，老闆先看這四格</h2><p>由同一位彙整人依校方付款帳填寫。0 表示確認沒有，空白表示還未核對。</p></div><button class="btn secondary" id="demo-toggle" type="button" aria-pressed="false">看示範數字</button></div>
+    <p class="professional-note" style="margin:-7px 0 8px">前三個工作目標各有用途。詢問看需求，付費看完成報名，企業看派訓商機。 <a href="#why-pilot">為什麼先用 10、3、2</a></p>
     <div id="demo-alert" class="notice warn" hidden>目前顯示示範。這是用來教團隊怎麼看圖的數字，未計入中原實績，回報按鈕暫停。</div>
     <div class="panel" style="margin-top:12px">
       <div class="fourcol" aria-live="polite" aria-label="老闆四項數字">
@@ -508,10 +551,11 @@
         <ul class="steps">
           <li><span class="stepnum">先</span><div><strong>連續七天，新增廣告費 NT$0</strong><p>沿用網站、Threads、既有 EDM、官方 LINE 和手機。先把有詢問卻未付的原因處理掉。</p></div></li>
           <li><span class="stepnum">再</span><div><strong>只有同班已有 3 席可核對的自然付款，才提小額測試</strong><p>也要有空位、手機可付款、剩餘時間夠。主管若有額度，可先核一班 NT$500–1,000 總上限。</p></div></li>
-          <li><span class="stepnum">停</span><div><strong>到上限即停花，留 48 小時對款</strong><p>滿班、錯價、付款卡住立即停。實付少或成本太高先修一件事，再決定是否值得開另一輪。</p></div></li>
+          <li><span class="stepnum">停</span><div><strong>到上限即停花，先留 48 小時對款</strong><p>滿班、錯價、付款卡住立即停。若實際付款流程更久，延長對帳時間，維持停花。實付少或成本太高，先修一件事。</p></div></li>
         </ul>
         <p class="notice">參考算式　每席淨收 NT$3,000，減新增授課與材料 NT$1,200，每席貢獻 NT$1,800。保留一半的話，每多帶來一席可接受的廣告成本約 NT$900。</p>
         <p class="small" style="margin:10px 0 0">以上是起步建議。要再加碼，至少有 3 個該付費批次的有效付費席、成本低於核定上限、仍有空位及足夠時間。每席廣告成本用該批廣告費除以來源可核對的有效付費席。零席就暫停，先查付款流程和來源。</p>
+        <a class="why-link" href="#why-budget">試投金額、三席與 48 小時的依據</a>
       </div>
     </div>
     <div class="panel" style="margin-top:14px">
@@ -536,55 +580,143 @@
     </div>
   </section>
 
-    <section id="seo" class="region" aria-labelledby="seo-title">
-    <div class="section-head"><div><h2 id="seo-title">免費 SEO，工讀生先做 20 分鐘</h2><p>SEO 是讓正在用 Google 找課的人看得到我們。先找出對方用的字，再把官網該班的內容寫清楚。</p></div></div>
-    <div class="decision-flow" aria-label="SEO 查詢到回看的流程">
-      <div class="card"><strong>① 找字</strong><p>Google 搜尋、Threads、櫃台實際問題。</p></div>
-      <div class="card"><strong>② 看季節</strong><p>Trends 比相同地區與期間。</p></div>
-      <div class="card"><strong>③ 核對官網</strong><p>Search Console 看該頁的查詢和索引。</p></div>
-      <div class="card"><strong>④ 回看</strong><p>改一項，記改前後的點擊、詢問與收款。</p></div>
+      <section id="seo" class="region" aria-labelledby="seo-title">
+    <div class="guide-header">
+      <div><span class="tag">免費 SEO 實作</span><h2 id="seo-title">用四種證據找到招生卡在哪</h2><p>第一次挑一門有空位、報名頁已確認的課。先查有人怎麼找，再看中原有沒有出現、有人點進來後能不能付費。</p></div>
+      <div class="actions"><a class="btn secondary" href="#seo-tools">查工具操作</a><a class="btn secondary" href="#seo-measure">算改版前後</a></div>
+    </div>
+    <div class="route-map" aria-label="SEO 招生量測流程">
+      <article><b>先查需求</b><strong>大家怎麼找課</strong><p>Google、Trends、Bing、Ahrefs 看用字和季節。</p></article>
+      <article><b>再查曝光</b><strong>有沒有看到中原</strong><p>Search Console 看同頁的曝光、排名和點閱率。</p></article>
+      <article><b>再查官網</b><strong>點進去能不能報名</strong><p>PageSpeed、手機測試、GA4 看進站和流程。</p></article>
+      <article><b>最後對款</b><strong>有多少人真的付費</strong><p>校方訂單和退款資料確認。來源不明留空或記未知。</p></article>
     </div>
     <div class="twocol">
-      <article class="card">
-        <span class="tag">公開查詢　瀏覽器即可</span>
-        <h3 style="margin-top:8px">Google 搜尋與 Trends</h3>
+      <article class="panel">
+        <h3>第一次怎麼做</h3>
         <ol class="ordered">
-          <li>搜 3 個詞。抄下自動完成、相關搜尋（若有）、前三個相關結果的頁名與家長常問的資訊。</li>
-          <li>在 Google Trends 按「探索」，比較 2–3 組搜尋字詞。地區先用台灣，時間選過去 12 個月。看寒暑假前是否升溫。</li>
-          <li>在下方看「相關查詢」。地方詞資料太少時，先比「冬令營」「兒童程式營」，另用 Google 搜尋核對中壢、桃園的實際結果。</li>
+          <li><strong>先查 3 個人真的會打的詞。</strong>從櫃台或 Threads 的實際問題找起，用「地區＋班種」和「班種＋想知道的事」。記下 3 個有用的搜尋結果與它們回答的問題。</li>
+          <li><strong>選 1 個官網正式入口。</strong>拿同一班的 URL 去 Search Console 做網址審查並查成效。從最近完整的 28 天記下曝光、點擊、CTR、平均排名、查詢與手機篩選。</li>
+          <li><strong>一輪只改 1 項。</strong>先解最可能的障礙。查得到但少人點，就先改清楚搜尋標題。點進去普遍問同個問題，就先補常見問題。手機報名卡住，先交網站或櫃台排除。</li>
+          <li><strong>設定回看。</strong>首週查改動有沒有上線、手機能否完成報名。14–28 天後，用同頁、相同篩選與相同天數對比，並另看詢問、淨付費席與淨收款。</li>
         </ol>
         <div class="keyword-list" aria-label="複製 SEO 練習搜尋詞">
           <button type="button" data-text="桃園 冬令營">桃園 冬令營</button><button type="button" data-text="中壢 Excel 初階">中壢 Excel 初階</button><button type="button" data-text="桃園 工地主任 訓練">桃園 工地主任 訓練</button><button type="button" data-text='site:oce.cycu.edu.tw "AI繪圖"'>搜尋中原 AI 繪圖</button>
         </div>
-        <p class="small" style="margin-top:8px">Trends 的 0–100 是相對熱度，0 也可能是資料不足。搜尋建議可當用字線索。用 <code>site:</code> 快速找頁，正式索引狀態以 Search Console 的網址審查為準。</p>
-        <p class="small"><a href="https://www.google.com/" target="_blank" rel="noopener">Google 搜尋</a>　<a href="https://trends.google.com/trends/explore?geo=TW" target="_blank" rel="noopener">Google Trends 台灣</a>　<a href="https://support.google.com/trends/answer/4365533?hl=zh-Hant" target="_blank" rel="noopener">Google 說明 0–100</a></p>
+        <p class="professional-note">3 個詞是新手起步量，方便一次看完。看到家長實際問的是接送、年級或午餐，這些字比熱門泛詞更適合拿來補頁面。</p>
       </article>
-      <article class="card">
-        <span class="tag blue">校方帳號　由網站管理人員給權限</span>
-        <h3 style="margin-top:8px">Search Console 看自己的課程</h3>
-        <ol class="ordered">
-          <li>進入已驗證的中原推廣站資源，點「成效」的搜尋結果。選最近 28 天，新增「網頁」篩選，貼正式課程網址。再看「查詢」。</li>
-          <li>記下期間、查詢字、曝光、點擊及點閱率，保留畫面或匯出。優先看與課程吻合、已有曝光但少點擊的字。比對的是同頁、同樣天數與相近招生階段。</li>
-          <li>零曝光或疑似找不到頁面時，貼到「網址審查」。若有索引或轉址問題，把狀態和網址交網站管理人員。</li>
-        </ol>
-        <p class="small">沒權限先做左邊公開查詢，把資料交給有權限的同仁。只有課務核准的內容由網站管理人員更新。</p>
-        <p class="small"><a href="https://search.google.com/search-console/" target="_blank" rel="noopener">開啟 Search Console</a>　<a href="https://support.google.com/webmasters/answer/10268906?hl=zh-Hant" target="_blank" rel="noopener">成效報表說明</a>　<a href="https://support.google.com/webmasters/answer/9012289?hl=zh-Hant" target="_blank" rel="noopener">網址審查說明</a></p>
+      <article class="panel">
+        <h3>數字怎麼讀，讀完優先做什麼</h3>
+        <ul class="short-list">
+          <li><strong>有曝光、少點擊。</strong>先核對搜尋字和課程對不對、手機和桌機分開看、平均排名是否大變。情況相近時，先讓標題說出地區、班種或適合誰。</li>
+          <li><strong>曝光很少或缺資料。</strong>先查正式頁是否已被 Google 收錄、是否換過網址，再看字有沒有季節性。<code>site:</code> 只是快找網頁的入口，索引以網址審查為準。</li>
+          <li><strong>點擊有增加，詢問沒動。</strong>用兩支手機實測報名，核對關鍵資訊和校方付款紀錄。先修最常碰到的一個障礙。</li>
+          <li><strong>點擊或訂單樣本很少。</strong>記原始分母、保留證據並延長觀察。有檔期、空位、價格或促銷變動時，一起寫在決策紀錄。</li>
+        </ul>
+        <div class="why-panel"><p><strong>為什麼要用同一個網址和相近日數？</strong> 一次只改一項比較容易找出原因。寒假前後的需求、排名和排課都會影響數字，前後對照是工作線索。需要估計新增業績，再找同類未改班級或同期對照。</p></div>
+        <p class="small" style="margin-top:8px"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw" target="_blank" rel="noopener">Google SEO 入門</a>　<a href="https://support.google.com/webmasters/answer/7042828?hl=zh-Hant" target="_blank" rel="noopener">曝光、排名與點擊口徑</a></p>
       </article>
     </div>
-    <div class="twocol" style="margin-top:12px">
-      <article class="card"><h3>這幾種數字，接著做什麼</h3>
-        <ul class="short-list">
-          <li><strong>有相關曝光、少點擊。</strong>先改一個頁面標題，寫清地區、課型或受眾。可用「中壢兒童 AI 繪圖冬令營｜中原大學推廣教育」，再由課務確認內容完全符合。</li>
-          <li><strong>點進去，卻一直問同一件事。</strong>先補最常被問的接送、上課時間、師資、資格或報名費。跨梯次用一個穩定的課程分類入口，再連到可售班。</li>
-          <li><strong>手機太慢或無法報名。</strong>用 PageSpeed Insights 貼同一網址，看手機報告與最大問題，寫給網站同仁。再用兩支手機實走報名與付款。</li>
-        </ul>
-        <p class="small"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw" target="_blank" rel="noopener">Google SEO 入門</a>　<a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">PageSpeed Insights</a></p>
-      </article>
-      <article class="card"><h3>回看日期先寫下來</h3>
-        <p>第一週確認改版、手機報名與點擊開始有沒有資料。有足夠資料再用 14–28 天的相近期間比較。從 Google 進站的人是否詢問或付費，由網站與校方訂單核對。</p>
-        <p class="small">Search Console 看搜尋曝光與點擊。已安裝的 GA4 看來源工作階段。學費、退款與付費席以校方對帳為準。資料少，決策欄就記「資料不足，再觀察」。</p>
-        <p class="small">校方若已有可用 Google Ads 帳戶，才考慮關鍵字規劃工具。Google 說明基本功能需要完成帳戶和帳單設定，零預算首週用公開搜尋、Trends 加 Search Console 就夠。 <a href="https://support.google.com/google-ads/answer/7337243?hl=zh-Hant" target="_blank" rel="noopener">關鍵字規劃工具條件</a></p>
-        <a class="btn secondary" href="#decisions">去記這次 SEO 決定</a>
+
+    <div id="seo-tools" class="panel" style="margin-top:14px">
+      <h3>工具操作卡</h3>
+      <p class="small">先做搜尋、Trends、Search Console、PageSpeed。需要第二個市場訊號、地圖成效或技術稽核時，再打開其他工具。每次抄下平台、地區、期間與網址，後續才能重做。</p>
+      <div class="method-grid">
+        <details class="method" open>
+          <summary>Google 搜尋與 Trends <span class="method-label">公開</span></summary>
+          <p><strong>怎麼用</strong>　搜尋在地詞看結果類型與相關搜尋。在 Trends「探索」選台灣、過去 12 個月、網頁搜尋，放 2–3 個搜尋字詞並選同一地區和日期。</p>
+          <p><strong>記什麼、為什麼</strong>　記常見問句與旺季。Trends 的 0–100 是同一設定下的相對熱度，0 可能是資料太少。地方詞太少就擴到台灣或較廣的詞，再用櫃台問題核對。</p>
+          <p class="small"><a href="https://trends.google.com/trends/explore?geo=TW" target="_blank" rel="noopener">探索台灣趨勢</a>　<a href="https://support.google.com/trends/answer/4365533?hl=zh-Hant" target="_blank" rel="noopener">Google 熱度口徑</a></p>
+        </details>
+        <details class="method" open>
+          <summary>Search Console <span class="method-label">由校方授權</span></summary>
+          <p><strong>怎麼用</strong>　開中原推廣站的已驗證資源，成效 → 搜尋結果 → 網頁 → 篩正式網址，再看「查詢」。選「日期比較」，固定國家、裝置與搜尋類型。另在「網址審查」看索引和 Google 選用的標準網址。</p>
+          <p><strong>記什麼、為什麼</strong>　曝光看有無出現，點擊看切入數，CTR＝點擊 ÷ 曝光，平均排名提供背景。查詢表會省略部分匿名資料。每週可分「有中原字樣」與「非品牌詞」看趨勢，分組加總可能與報表總量有差。</p>
+          <p class="small"><a href="https://search.google.com/search-console/" target="_blank" rel="noopener">開啟 Search Console</a>　<a href="https://support.google.com/webmasters/answer/17011165?hl=zh-Hant" target="_blank" rel="noopener">篩選、比較與限制</a>　<a href="https://support.google.com/webmasters/answer/9012289?hl=zh-Hant" target="_blank" rel="noopener">網址審查</a></p>
+        </details>
+        <details class="method">
+          <summary>Bing Webmaster Tools <span class="method-label">免費帳號</span></summary>
+          <p><strong>怎麼用</strong>　進 Keyword Research 輸入「冬令營」「Excel 課程」等根詞，地區、語言、裝置用相同設定。如果有台灣與所需語言選項，再切換篩選。看 Related keywords 和 Question keywords。</p>
+          <p><strong>記什麼、為什麼</strong>　記 Bing 搜尋量、期間及相關問句。用 Bing 當第二個需求訊號，取可實際回答的題目。Bing 與 Google 使用者和資料口徑各自比較。</p>
+          <p class="small"><a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener">Bing Webmaster Tools</a>　<a href="https://www.bing.com/webmasters/help/keyword-research-628070b6" target="_blank" rel="noopener">Keyword Research 官方教學</a></p>
+        </details>
+        <details class="method">
+          <summary>Ahrefs Keyword Generator <span class="method-label">免費網頁版</span></summary>
+          <p><strong>怎麼用</strong>　選搜尋引擎和地區，輸入一個主題，查看 Phrase match 或 Questions。把符合實際課程的詞記到班級清單。</p>
+          <p><strong>記什麼、為什麼</strong>　用查得到的估計月搜尋量比較同一工具、同一地區下的字。即使看到難度和月量，也先用 Search Console 與在地問題驗證。低量的「桃園 品管回訓」仍可能有明確報名意圖。</p>
+          <p class="small"><a href="https://ahrefs.com/keyword-generator" target="_blank" rel="noopener">Ahrefs 免費關鍵字工具與口徑</a></p>
+        </details>
+        <details class="method">
+          <summary>PageSpeed Insights 與 Lighthouse <span class="method-label">公開網址即可</span></summary>
+          <p><strong>怎麼用</strong>　貼正式課頁，先選手機，記是此網址還是整站的近 28 天實際資料。沒實際資料就看下方 Lighthouse 單次模擬找問題，並用手機實走報名與付款。</p>
+          <p><strong>記什麼、為什麼</strong>　Google 實際資料第 75 百分位的良好門檻是 LCP ≤ 2.5 秒（主內容載入）、INP ≤ 200 毫秒（操作回應）、CLS ≤ 0.1（版面跳動）。把問題網址、截圖與操作步驟交網站同仁。</p>
+          <p class="small"><a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">開啟 PageSpeed Insights</a>　<a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener">實際資料、模擬與門檻</a></p>
+        </details>
+        <details class="method">
+          <summary>Screaming Frog SEO Spider <span class="method-label">免費版每次 500 URL</span></summary>
+          <p><strong>怎麼用</strong>　由校方網站同仁核准後，在工具選 Mode → List，用一份短清單貼優先課頁，查看 Response Codes、Page Titles、Indexability。先用最常推的班做核對。</p>
+          <p><strong>記什麼、為什麼</strong>　找失效連結、不合理的轉址、重複標題與索引指令。500 是工具上限。工具診斷的是網站狀態，實際 Google 收錄仍用網址審查。</p>
+          <p class="small"><a href="https://www.screamingfrog.co.uk/seo-spider/" target="_blank" rel="noopener">下載與免費限制</a>　<a href="https://www.screamingfrog.co.uk/seo-spider/user-guide/general/" target="_blank" rel="noopener">官方操作手冊</a></p>
+        </details>
+        <details class="method">
+          <summary>Google 複合式搜尋結果測試 <span class="method-label">公開網址即可</span></summary>
+          <p><strong>怎麼用</strong>　貼正式網址和測試手機版。若網站本來就放了 Google 支援的結構化資料，將類型、錯誤或提醒截圖交網站管理員。</p>
+          <p><strong>記什麼、為什麼</strong>　它檢查某些額外呈現形式的資格。即使通過，Google 仍會決定是否顯示。先把招生頁、日期、費用及付款弄順，免得把維護時間花在對短期成交幫助有限的地方。</p>
+          <p class="small"><a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Google 測試工具</a>　<a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener">Google 資格規則</a></p>
+        </details>
+        <details class="method">
+          <summary>Google 商家檔案成效 <span class="method-label">已有且獲授權才用</span></summary>
+          <p><strong>怎麼用</strong>　用有權限的校方帳號進已驗證檔案，點「成效」並選日期。記實際可見的搜尋字、網站點擊、電話按鈕點擊或路線。</p>
+          <p><strong>記什麼、為什麼</strong>　看大家是否在找地點、上課時間或到校方式。電話按鈕點擊代表有人按過，後續詢問和收款仍由校方查。沒有合適的檔案就跳過。</p>
+          <p class="small"><a href="https://support.google.com/business/answer/9918094?hl=zh-Hant" target="_blank" rel="noopener">商家成效指標</a></p>
+        </details>
+        <details class="method">
+          <summary>GA4 自然搜尋與校方訂單 <span class="method-label">已安裝才有資料</span></summary>
+          <p><strong>怎麼用</strong>　GA4 報表 → 獲客 → 流量開發，篩「工作階段來源／媒介」的 <code>google / organic</code>，用相同期間對照目標課程的到達網頁。網站已正確設定報名事件時，才看該事件。</p>
+          <p><strong>記什麼、為什麼</strong>　Google 點擊和站內工作階段口徑不同。網頁看得到的是行為，校方記的是款項。可用同一課程代碼、期間和已核對來源對帳。點擊、工作階段、訂單及付費席各保留自己的欄。</p>
+          <p class="small"><a href="https://support.google.com/analytics/answer/12923437?hl=zh-Hant" target="_blank" rel="noopener">GA4 流量開發</a></p>
+        </details>
+        <details class="method">
+          <summary>Google Ads 關鍵字規劃工具 <span class="method-label">既有帳戶才考慮</span></summary>
+          <p><strong>怎麼用</strong>　若已有校方核准的 Google Ads 帳戶，在工具選關鍵字規劃 → 尋找新關鍵字，固定地區、語言和期間，比較月搜尋估計。</p>
+          <p><strong>記什麼、為什麼</strong>　用搜尋量幫忙排題目。廣告競爭度衡量廣告主的競爭。Google 需要帳戶與帳單設定才能用基本功能，首週用前面的免費工具就能完成。</p>
+          <p class="small"><a href="https://support.google.com/google-ads/answer/7337243?hl=zh-Hant" target="_blank" rel="noopener">規劃工具的使用條件</a>　<a href="https://support.google.com/google-ads/answer/3022575?hl=zh-Hant" target="_blank" rel="noopener">Google 預估及競爭度口徑</a></p>
+        </details>
+      </div>
+    </div>
+
+    <div id="seo-measure" class="twocol" style="margin-top:14px">
+      <section class="panel measure" aria-labelledby="seo-measure-title">
+        <span class="tag">點閱率可試算</span><h3 id="seo-measure-title" style="margin-top:8px">搜尋曝光一樣算，才知道點擊有沒有變</h3>
+        <p class="small">貼同頁、相同篩選的前後區間。例題只填這個試算，正式實績請另留決策紀錄。</p>
+        <div class="fields">
+          <label class="field">改前曝光<input id="seo-before-impressions" type="number" min="0" max="999999999" step="1" inputmode="numeric" placeholder="例 120"></label>
+          <label class="field">改前點擊<input id="seo-before-clicks" type="number" min="0" max="999999999" step="1" inputmode="numeric" placeholder="例 3"></label>
+          <label class="field">改後曝光<input id="seo-after-impressions" type="number" min="0" max="999999999" step="1" inputmode="numeric" placeholder="例 160"></label>
+          <label class="field">改後點擊<input id="seo-after-clicks" type="number" min="0" max="999999999" step="1" inputmode="numeric" placeholder="例 8"></label>
+        </div>
+        <div aria-live="polite" aria-label="前後點閱率比較">
+          <p class="chart-context" id="seo-chart-scale">共用橫軸 0–10%</p>
+          <div class="chart-row"><span>改前 CTR</span><div class="track" aria-hidden="true"><span class="fill grey" id="seo-before-bar"></span></div><span id="seo-before-rate">—</span></div>
+          <div class="chart-row"><span>改後 CTR</span><div class="track" aria-hidden="true"><span class="fill" id="seo-after-bar"></span></div><span id="seo-after-rate">—</span></div>
+          <dl class="stat-capsule">
+            <div><dt>點閱率變化</dt><dd id="seo-rate-diff">—</dd></div>
+            <div><dt>點擊次數變化</dt><dd id="seo-click-diff">—</dd></div>
+          </dl>
+          <p class="small" id="seo-calc-status" style="margin:8px 0">有曝光與點擊就能算。曝光為 0 時，點閱率沒有分母。</p>
+        </div>
+        <div class="actions"><button class="btn secondary" id="seo-load-example" type="button">帶入 120→160 曝光例題</button><button class="btn secondary" id="seo-clear" type="button">清空試算</button></div>
+        <p class="notice warn" id="seo-example-note" hidden>這組欄位已帶入例題。要填實際數字時，先清空再填。</p>
+      </section>
+      <article class="panel">
+        <h3>填完數字，怎麼把結論交出去</h3>
+        <p><strong>例題怎麼看。</strong> 3／120 是 2.5%，8／160 是 5%，增加 2.5 個百分點、5 次點擊。同時間曝光也增加，還需要看來源、排名、詢問和付款。把它記為「初步可保留，持續觀察」。</p>
+        <p><strong>小樣本為什麼要同時看分母？</strong> 1／20 就是 5%，多 1 次點擊就變 10%。百分比跳很大，實際只多一次。看到這種情況，先寫原始筆數與下次回看日。</p>
+        <p id="seo-template" class="snippet">課程代號與正式網址｜查詢字｜工具與來源報表
+改前／改後日期｜地區／裝置｜曝光｜點擊｜CTR｜平均位置
+有效詢問｜站內可量測的步驟｜校方有效付費席／淨收｜改了哪一項
+同期變動（假期／價格／空位）｜決定｜下次回看日</p>
+        <div class="actions"><button class="btn secondary" type="button" data-copy="seo-template">複製 SEO 量測格式</button><a class="btn secondary" href="#decisions">記到決策紀錄</a></div>
       </article>
     </div>
   </section>
@@ -668,6 +800,70 @@ GA4 來源工作階段（有資料才填）｜有效詢問｜淨付費席｜淨�
     </div>
   </section>
 
+    <section id="rationale" class="region" aria-labelledby="rationale-title">
+    <div class="guide-header">
+      <div><span class="tag">給主管的判斷依據</span><h2 id="rationale-title">每個數字為什麼這樣訂</h2><p>官網數字是查到的現況。團隊數字是首輪可調的工作假設。費用和成效例題只用於算給大家看。</p></div>
+      <div class="actions"><a class="btn secondary" href="#why-pilot">首週目標</a><a class="btn secondary" href="#why-budget">成本與停損</a></div>
+    </div>
+    <div class="route-map" aria-label="通用招生決策步驟">
+      <article><b>找問題</b><strong>卡在哪一段</strong><p>沒有曝光、沒有詢問和沒有付款，要處理的事各不相同。</p></article>
+      <article><b>做小測試</b><strong>這次只改一個地方</strong><p>看得出素材、地點、價格或流程哪一個最可能有效。</p></article>
+      <article><b>先寫判斷條件</b><strong>什麼時候看</strong><p>開跑前記原始數字、最大成本和下次回看日。</p></article>
+      <article><b>對帳後決定</b><strong>保留、修正或停</strong><p>先看付款、可售席與工時，再決定是否增加投入。</p></article>
+    </div>
+    <article id="why-pilot" class="panel">
+      <h3>少人團隊怎麼訂第一輪</h3>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="首週工作與目標依據">
+        <table class="rationale-table">
+          <thead><tr><th scope="col">頁面上的數字</th><th scope="col">為什麼採用</th><th scope="col">何時調整</th></tr></thead>
+          <tbody>
+            <tr><td>821 筆 → 799 筆</td><td>兩個官網篩選入口合計 821 筆，以課程代碼去重後 799 筆。其中 469 招生中、294 確定開班、4 滿班、32 不開班。這是 12/09 的公開清單快照。</td><td>可推名單每天用課務班表更新。課程筆數、剩餘席次與平台上的招生狀態各自核對。</td></tr>
+            <tr><td>先推 2–3 班</td><td>先挑一班家長容易理解的營隊和一班條件清楚的職能課。每班需要一位主責、確認可售、準備素材並有人跟付款。可核對的班型比較能看出差異。</td><td>只一人能跟單就縮成一班。有餘額、班務能接住、同仁有工時，才加第三班。</td></tr>
+            <tr><td>第 1 天、2–3 天、4–7 天</td><td>第一天查名額、價格和付款。第 2–3 天找有沒有需求。第 4–7 天追未付與對帳。每週可固定一天回報，跨一個週末也能看到不同時段。</td><td>接近截止時，當天就處理錯價、滿班與付款阻礙。實際付款有延遲時，在回報標出還在等待的筆數。</td></tr>
+            <tr><td>10 詢問、3 付費席、2 家需求</td><td>起步管理目標。10 個有效詢問便於主管抽查問題。3 席讓團隊練幾次從詢問到對款。2 家可初步知道企業窗口、訓練類型與時間。三種數字分開計。</td><td>有歷史資料，用對應課型的詢問和實付率回推需求。若歷史有效詢問轉付費約 20%，希望多 3 席時約需 15 個同口徑詢問。這是例算，企業派訓另估。</td></tr>
+            <tr><td>每天合計 75–90 分</td><td>工讀生 30 分、正職 30–45 分、彙整 15 分。五個工作日約 6 小時 15 分至 7 小時 30 分。支出為零時，工時仍是投入。</td><td>連續幾天超時，先縮主推班或對話量。把設計、企業通電話和退款處理實記工時。</td></tr>
+            <tr><td>2/03 收款截點</td><td>順著 2027/02/04 起的政府辦公行事曆連假設一個可對帳日期，提早排校方請款、退款和催繳處理。</td><td>依校方財務實際營業日、刷卡入帳或企業請款時間調整。活動報名截止、開課日與實際入帳各有日期。 <a href="https://www.dgpa.gov.tw/information?pid=13114&amp;uid=83" target="_blank" rel="noopener">2027 年政府行事曆</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+    <article id="why-channel" class="panel" style="margin-top:14px">
+      <h3>為什麼不同課用不同打法</h3>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="各招生管道與實作理由">
+        <table class="rationale-table">
+          <thead><tr><th scope="col">做法</th><th scope="col">想解決的問題</th><th scope="col">拿什麼確認</th></tr></thead>
+          <tbody>
+            <tr><td>Threads 30 分鐘、看 5 則、交最多 2 則</td><td>把時間分給找需求、寫有幫助的回覆、審核和交班。先挑近期有實際求課的內容，方便回查，半小時也能做完。</td><td>把找到、實際發布、有效詢問和付費分開。無合適的串就記 0 或換詞。留言數量先看需求和品質。</td></tr>
+            <tr><td>營隊與藝文先給實際作品</td><td>家長先確認對象、時間、接送和費用。成人體驗也要估交通與材料。照片或 15 秒示範是製作尺度，讓團隊可以重用。</td><td>同一入口先看常見問題與同班實付。內容時間不夠時，資訊完整和可報名優先。</td></tr>
+            <tr><td>職能看成果、語言看續班</td><td>上班族關心學完能做的事。語言舊生已有程度和時段資訊，先配到下一級。證照、補助、學分先查資格，減少報錯與退款。</td><td>Excel／Power BI 看有效付費席及時段障礙，語言看續報，資格課記符合資格的詢問與完成報名。</td></tr>
+            <tr><td>企業看近 90 天、先問 10 家</td><td>近期決標讓名單較貼近桃園在地工程，90 天是找名單的期間。打總機能確認工務或人資負責誰。10 家是可分配的首輪工時。</td><td>決標是找聯絡對象的線索。已知訓練類型、期限、人數和負責窗口才算有效需求。初訓或回訓由課務確認，最後以入帳計業績。</td></tr>
+            <tr><td>DM 兩點、每點 10–15 張</td><td>讓團隊能先試印掃碼，兩點用同一文案與不同代碼。小量先測現場是否真的有人看到、發出、能掃碼詢問。</td><td>用實發張數作比較背景，查看有效詢問及淨付費席。總印刷成本除可核對淨付費席，零席只報費用。小樣本先調一個點或一個因素。</td></tr>
+            <tr><td>每封 EDM／每張 DM 先放一個入口</td><td>同一則內容有一個明確的下一步，櫃台才容易確認來源。每點用不同 UTM 內容代碼，避免混成同一個結果。</td><td>UTM 用於送出後回查網站來路。官方 LINE、EDM、FB、IG 和 Threads 的平台數字各自比較。最後用校方付款、退款和主來源去重。</td></tr>
+            <tr><td>競品公告價的三個例子</td><td>同一地區的競品可以提醒我們補課程資訊。跨班的價格差若混了不同時數、對象、補助，無法直接用來喊降價。</td><td>同類比對日期、時數、程度、資格與最終自付。校方每班原價、早鳥或補助標明來源與截止，活動前再核對可用條件。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+    <article id="why-budget" class="panel" style="margin-top:14px">
+      <h3>成本、加碼和停損怎麼算</h3>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="預算、停損和收入推估依據">
+        <table class="rationale-table">
+          <thead><tr><th scope="col">頁面上的數字或公式</th><th scope="col">為什麼採用</th><th scope="col">什麼情況加碼或停</th></tr></thead>
+          <tbody>
+            <tr><td>首週廣告費 NT$0</td><td>先確認流程、查需求、善用自己的舊生與既有管道。報名頁有障礙時，買流量會把同一問題放大。其它現金支出與工時照樣登記。</td><td>同班至少 3 席自然付款是小樣本的起跑檢查。再查剩位、報名、截止和貢獻，才決定是否提測試。</td></tr>
+            <tr><td>單班試投 NT$500–1,000</td><td>這是新手可討論的整批支出上限。主管先同意能承受的金額，每次限一班、一組受眾或方案、單一目標，方便回查。</td><td>金額取不超過能承受損失、剩餘可售席的貢獻、核定上限。金額太低會只有少量結果，仍可繼續用自然渠道。廣告隨時能停。</td></tr>
+            <tr><td>到上限停花，先等 48 小時</td><td>有人點進來後稍晚才付，平台和校方報表到帳也有時間差。48 小時是起始對帳等待時間，企業匯款等流程常需要更久。</td><td>錯價、滿班或付款故障立刻停。維持停花到可以對帳。只有至少 3 個該批可追蹤的淨付費席、每席成本低於上限、仍可售且有時間，才提下一輪。</td></tr>
+            <tr><td>每席淨收 − 新增成本＝每席貢獻</td><td>例題 NT$3,000 扣 NT$1,200 得 NT$1,800。若保留一半作餘裕，例題能接受的每席獲客成本約 NT$900。這個保留比例可調。</td><td>把教材、付款手續費、耗材與本次因新增班才增加的師資、場地算進相應層級。整班開班要另核固定成本。廣告費 ÷ 可核對有效席是獲客成本；零席看已花的金額。</td></tr>
+            <tr><td>去年同期 ×（1＋成長率），再扣自然基線</td><td>例題為 NT$100,000 × 1.10＝NT$110,000，扣 NT$96,500 自然基線後差 NT$13,500。差額 ÷ 每席淨收 NT$4,500 往上取整，至少多 3 席。</td><td>比較同樣春節前週數、收退款口徑和課型。用財務預估自然基線。實際名額少過所需席次，先調整班表、價格或目標。</td></tr>
+            <tr><td>付款、退費、付費席、新支出與工時</td><td>淨收＝已收減已退，付費席扣該批全額退掉的席位。企業入帳已含在總收，企業詢問另記。現金支出與人投入時間分開，老闆能判斷值不值得繼續。</td><td>資料未知留白，確認沒有才填 0。遇到跨週退款，依校方口徑標記期間，回報單週淨收也可為負。對帳落差先查來源與重複訂單。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+    <div class="why-panel"><p><strong>開做前寫判斷。做完再追加結果。</strong> 用同一測試代號留日期、基準、來源、單一改動、花費上限、實際付款和下次回看日。遇到旺季、優惠或空位一起變動，照實寫進備註，方便老闆知道這次能下多大的結論。 <a href="#decisions">回到決策紀錄</a></p></div>
+  </section>
+
+
   <section id="tools" class="region" aria-labelledby="tools-title">
     <div class="section-head"><div><h2 id="tools-title">免費與既有工具總表</h2><p>用前確認校方權限與方案用量。先選今天用得到的工具，每個管道只指定一人記數字。</p></div></div>
     <div class="threecol">
@@ -734,6 +930,7 @@ GA4 來源工作階段（有資料才填）｜有效詢問｜淨付費席｜淨�
           <div class="chart-row"><span>不開班</span><div class="track"><span class="fill grey" style="--w:6.82%"></span></div><span>32</span></div>
         </div>
         <p class="small">以最多一列為比例尺。此圖含年前、年後及公告項目，與校方實際剩餘名額分開。兩個入口原始合計 821 筆，去重後 799 筆。</p>
+        <p class="small">這個圖用來看公開清單有多大。如果要估還能賣幾席、值不值得推，回到課務的可售席與財務的成本。 <a href="#why-pilot">盤點怎麼用</a></p>
         <p class="notice">兩個人也能先做　選已開班尚有空位，或只差少量人能成班、整班仍有利潤的梯次。每班只做一個主要報名入口。</p>
         <p class="small" style="margin-top:10px"><a href="https://oce.cycu.edu.tw/search/?all=1" target="_blank" rel="noopener">中原公開課程</a>　<a href="https://oce.cycu.edu.tw/search/?status=ongoing" target="_blank" rel="noopener">開課中篩選</a></p>
       </div>
@@ -1129,6 +1326,55 @@ GA4 來源工作階段（有資料才填）｜有效詢問｜淨付費席｜淨�
     display();
   }
 
+  function setupSeoComparison() {
+    const before = [find("seo-before-impressions"), find("seo-before-clicks")];
+    const after = [find("seo-after-impressions"), find("seo-after-clicks")];
+    const inputs = [...before, ...after];
+    const decimal = new Intl.NumberFormat("zh-TW", {maximumFractionDigits: 2});
+    const signed = new Intl.NumberFormat("zh-TW", {maximumFractionDigits: 2, signDisplay: "exceptZero"});
+    const exampleNote = find("seo-example-note");
+
+    function readPair([impressions, clicks]) {
+      if (!impressions.validity.valid || !clicks.validity.valid) return {issue: "請填 0 以上的整數。"};
+      if (!impressions.value || !clicks.value) return {};
+      const seen = impressions.valueAsNumber;
+      const clicked = clicks.valueAsNumber;
+      if (!Number.isInteger(seen) || !Number.isInteger(clicked)) return {issue: "請核對曝光與點擊。"};
+      if (clicked > seen) return {issue: "此試算請填同一報表的曝光與點擊，點擊不可超過曝光。"};
+      return {clicked, rate: seen ? 100 * clicked / seen : null};
+    }
+
+    function display() {
+      const earlier = readPair(before);
+      const later = readPair(after);
+      const hasPair = Number.isFinite(earlier.rate) && Number.isFinite(later.rate);
+      const scale = Math.max(10, Math.ceil(Math.max(earlier.rate || 0, later.rate || 0) / 10) * 10);
+      find("seo-chart-scale").textContent = "共用橫軸 0–" + scale + "%";
+      [["before", earlier], ["after", later]].forEach(([name, period]) => {
+        find("seo-" + name + "-rate").textContent = Number.isFinite(period.rate) ? decimal.format(period.rate) + "%" : "—";
+        bar("seo-" + name + "-bar", period.rate ?? null, scale);
+      });
+      find("seo-rate-diff").textContent = hasPair ? signed.format(later.rate - earlier.rate) + " 個百分點" : "—";
+      find("seo-click-diff").textContent = Number.isInteger(earlier.clicked) && Number.isInteger(later.clicked)
+        ? signed.format(later.clicked - earlier.clicked) + " 次"
+        : "—";
+      find("seo-calc-status").textContent = earlier.issue || later.issue || (hasPair
+        ? "對照詢問與付費。曝光、排名、季節或課程條件變動時請一起記。"
+        : "有曝光與點擊就能算。曝光為 0 時，點閱率沒有分母。");
+    }
+
+    function fillExample(values, showNotice) {
+      inputs.forEach((input, index) => { input.value = values[index]; });
+      exampleNote.hidden = !showNotice;
+      display();
+    }
+
+    inputs.forEach(input => input.addEventListener("input", display));
+    find("seo-load-example").addEventListener("click", () => fillExample(["120", "3", "160", "8"], true));
+    find("seo-clear").addEventListener("click", () => fillExample(["", "", "", ""], false));
+    display();
+  }
+
   fields.forEach(input => input.addEventListener("input", () => { save(); render(); }));
   checks.forEach(input => input.addEventListener("change", () => { save(); renderChecklist(); }));
   tabs.forEach((button, index) => {
@@ -1172,6 +1418,7 @@ GA4 來源工作階段（有資料才填）｜有效詢問｜淨付費席｜淨�
   render();
   renderLink();
   setupDecisions();
+  setupSeoComparison();
 })();
 </script>
 </body>
